@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://cf5ctrk521r7i"]
+
+[ext_resource type="Script" uid="uid://dmw5j4e7d2cw7" path="res://scenes/UI/ten_pull.gd" id="1_d3pyg"]
+[ext_resource type="PackedScene" uid="uid://jndbs6hrpt2n" path="res://scenes/UI/btn_hero_select.tscn" id="2_kalfp"]
+[ext_resource type="Theme" uid="uid://d0jcm42dx1fip" path="res://resources/menu_theme.tres" id="3_xamb2"]
+[ext_resource type="PackedScene" uid="uid://b7eu3auub6drl" path="res://scenes/UI/essence_tracker.tscn" id="4_kalfp"]
+
+[node name="TenPull" type="Control" unique_id=641878921]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_d3pyg")
+result_scene = ExtResource("2_kalfp")
+
+[node name="BtnBack" type="Button" parent="." unique_id=505482605]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -8.0
+offset_top = -8.0
+grow_horizontal = 0
+grow_vertical = 0
+theme = ExtResource("3_xamb2")
+text = "BACK"
+
+[node name="EssenceTracker" parent="." unique_id=1451616315 instance=ExtResource("4_kalfp")]
+layout_mode = 1
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=2000531226]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CenterContainer" unique_id=138457344]
+clip_contents = false
+custom_minimum_size = Vector2(750, 1100)
+layout_mode = 2
+
+[node name="GridContainer" type="GridContainer" parent="CenterContainer/ScrollContainer" unique_id=267449835]
+layout_mode = 2
+mouse_filter = 2
+columns = 3

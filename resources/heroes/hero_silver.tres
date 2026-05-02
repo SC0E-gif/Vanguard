@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://dmvt3iv2ujv4m"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_k1g1b"]
+[ext_resource type="Texture2D" uid="uid://chegnkrruvv4w" path="res://assets/silver icon.png" id="2_2skyc"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="2_7mgln"]
+[ext_resource type="Texture2D" uid="uid://ekkm2pae3sj1" path="res://assets/silver portrait.jpg" id="3_s3xua"]
+
+[resource]
+script = ExtResource("2_7mgln")
+hero_id = 12
+name = "Silver"
+color = Color(0.48447555, 0.507645, 0.5429005, 1)
+cooldown = 9.0
+icon = ExtResource("2_2skyc")
+portrait = ExtResource("3_s3xua")
+rarity = 2
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

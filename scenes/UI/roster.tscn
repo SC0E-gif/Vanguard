@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://dk4qsj781v3tg"]
+
+[ext_resource type="Script" uid="uid://cftnlwxt3wbjc" path="res://scenes/UI/roster.gd" id="1_5ybby"]
+[ext_resource type="Theme" uid="uid://d0jcm42dx1fip" path="res://resources/menu_theme.tres" id="2_kqgoy"]
+
+[node name="Roster" type="Control" unique_id=1863405705]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5ybby")
+
+[node name="BtnBack" type="Button" parent="." unique_id=435502463]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -8.0
+offset_top = -8.0
+grow_horizontal = 0
+grow_vertical = 0
+theme = ExtResource("2_kqgoy")
+text = "BACK"

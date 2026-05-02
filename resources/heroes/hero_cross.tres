@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://ro7t16m1eus4"]
+
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="1_ao58c"]
+[ext_resource type="Texture2D" uid="uid://c3m4r5c3fuphl" path="res://assets/red icon.png" id="1_suomm"]
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="2_r5pn6"]
+[ext_resource type="Resource" uid="uid://coggmqlixp7ax" path="res://resources/shapes/shape_cross_a.tres" id="4_ikd1y"]
+[ext_resource type="Resource" uid="uid://be52hj1crixdl" path="res://resources/shapes/shape_cross_b.tres" id="5_bbu4w"]
+[ext_resource type="Texture2D" uid="uid://5lo7s0bgirg4" path="res://assets/red hero portrait.jpg" id="5_ikd1y"]
+
+[resource]
+script = ExtResource("1_ao58c")
+hero_id = 2
+name = "Zander"
+color = Color(0.74225295, 0.1439364, 0.23017356, 1)
+cooldown = 10.0
+icon = ExtResource("1_suomm")
+portrait = ExtResource("5_ikd1y")
+collision_rects = Array[ExtResource("2_r5pn6")]([ExtResource("4_ikd1y"), ExtResource("5_bbu4w")])
+polygon_points = PackedVector2Array(-50, -200, 50, -200, 50, -50, 200, -50, 200, 50, 50, 50, 50, 200, -50, 200, -50, 50, -200, 50, -200, -50, -50, -50)
+rarity = 1
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

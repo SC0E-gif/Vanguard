@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://c4sixtemjru0t"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_q20j4"]
+[ext_resource type="Resource" uid="uid://batm5eh63hq2b" path="res://resources/shapes/shape_basic_square.tres" id="2_2j1uw"]
+[ext_resource type="Texture2D" uid="uid://cokb2u8eopbgc" path="res://assets/common_4 icon.png" id="2_jxlgr"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="2_qi5pt"]
+[ext_resource type="Texture2D" uid="uid://b7d28jq6orm30" path="res://assets/common_4.jpg" id="3_2j1uw"]
+
+[resource]
+script = ExtResource("2_qi5pt")
+hero_id = 8
+name = "Isaac"
+color = Color(0.5529412, 0.2627451, 0.105882354, 1)
+cooldown = 10.0
+icon = ExtResource("2_jxlgr")
+portrait = ExtResource("3_2j1uw")
+collision_rects = Array[ExtResource("1_q20j4")]([ExtResource("2_2j1uw")])
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

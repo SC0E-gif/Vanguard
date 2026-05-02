@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="HeroRegistry" format=3 uid="uid://bagmc416vcfe1"]
+
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="1_ry25o"]
+[ext_resource type="Script" uid="uid://bvjyjxo5gshq7" path="res://scripts/hero_registry.gd" id="2_i6twl"]
+[ext_resource type="Resource" uid="uid://beq7bpv6m5a3y" path="res://resources/heroes/hero_column.tres" id="2_mssep"]
+[ext_resource type="Resource" uid="uid://ro7t16m1eus4" path="res://resources/heroes/hero_cross.tres" id="3_tx4ev"]
+[ext_resource type="Resource" uid="uid://0e4fr3s7lnkm" path="res://resources/heroes/hero_sweep.tres" id="4_u2te8"]
+[ext_resource type="Resource" uid="uid://dwj4yn2hqwej8" path="res://resources/heroes/hero_square.tres" id="5_tx4ev"]
+[ext_resource type="Resource" uid="uid://b288p5r3m7ki2" path="res://resources/heroes/hero_shar.tres" id="6_u2te8"]
+[ext_resource type="Resource" uid="uid://dlffd3vlong0t" path="res://resources/heroes/hero_common_1.tres" id="7_ynsk7"]
+[ext_resource type="Resource" uid="uid://btm2bxgbstn00" path="res://resources/heroes/hero_common_2.tres" id="8_e60cw"]
+[ext_resource type="Resource" uid="uid://cbsmsu7uj22qd" path="res://resources/heroes/hero_common_3.tres" id="9_78s5a"]
+[ext_resource type="Resource" uid="uid://c4sixtemjru0t" path="res://resources/heroes/hero_common_4.tres" id="10_vxf4x"]
+[ext_resource type="Resource" uid="uid://ono0bmc0uf3v" path="res://resources/heroes/hero_common_5.tres" id="11_lbakc"]
+[ext_resource type="Resource" uid="uid://c2ov24cw5v3vp" path="res://resources/heroes/hero_draco.tres" id="12_lbakc"]
+[ext_resource type="Resource" uid="uid://bwqrd6ruigm0h" path="res://resources/heroes/hero_lirael.tres" id="13_njqhb"]
+[ext_resource type="Resource" uid="uid://dmvt3iv2ujv4m" path="res://resources/heroes/hero_silver.tres" id="14_gfrm3"]
+[ext_resource type="Resource" uid="uid://dkt2w2x5voxda" path="res://resources/heroes/hero_sylvara.tres" id="15_cljca"]
+
+[resource]
+script = ExtResource("2_i6twl")
+hero_registry = Array[ExtResource("1_ry25o")]([ExtResource("2_mssep"), ExtResource("3_tx4ev"), ExtResource("4_u2te8"), ExtResource("5_tx4ev"), ExtResource("6_u2te8"), ExtResource("7_ynsk7"), ExtResource("8_e60cw"), ExtResource("9_78s5a"), ExtResource("10_vxf4x"), ExtResource("11_lbakc"), ExtResource("12_lbakc"), ExtResource("13_njqhb"), ExtResource("14_gfrm3"), ExtResource("15_cljca")])
+metadata/_custom_type_script = "uid://bvjyjxo5gshq7"

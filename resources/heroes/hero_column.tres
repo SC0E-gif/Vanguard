@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://beq7bpv6m5a3y"]
+
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="1_f7apf"]
+[ext_resource type="Texture2D" uid="uid://cb3pc35jr3fl4" path="res://assets/blue icon.png" id="1_oq2vk"]
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="2_oq2vk"]
+[ext_resource type="Texture2D" uid="uid://b8u2fahhnm6my" path="res://assets/blue hero portrait.jpg" id="4_0t0wb"]
+[ext_resource type="Resource" uid="uid://n1u04xccqg22" path="res://resources/shapes/shape_column.tres" id="4_eu706"]
+
+[resource]
+script = ExtResource("1_f7apf")
+name = "Merry"
+cooldown = 8.0
+icon = ExtResource("1_oq2vk")
+portrait = ExtResource("4_0t0wb")
+collision_rects = Array[ExtResource("2_oq2vk")]([ExtResource("4_eu706")])
+rarity = 1
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

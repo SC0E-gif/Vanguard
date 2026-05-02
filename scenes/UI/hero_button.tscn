@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://c1irp45i2qc1o"]
+
+[ext_resource type="Script" uid="uid://gk7qgpuoslcv" path="res://scripts/hero_button.gd" id="1_k6grw"]
+[ext_resource type="Theme" uid="uid://cc70qvvw71of4" path="res://resources/theme.tres" id="1_td4bw"]
+
+[node name="HeroButton" type="Button" unique_id=655510211]
+custom_minimum_size = Vector2(100, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_td4bw")
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("1_k6grw")

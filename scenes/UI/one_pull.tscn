@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://bdeb6xumgtoaf"]
+
+[ext_resource type="Script" uid="uid://isp7sjgc7gai" path="res://scenes/UI/one_pull.gd" id="1_e7t7o"]
+[ext_resource type="PackedScene" uid="uid://jndbs6hrpt2n" path="res://scenes/UI/btn_hero_select.tscn" id="2_4tc8u"]
+[ext_resource type="Theme" uid="uid://d0jcm42dx1fip" path="res://resources/menu_theme.tres" id="2_o0n46"]
+[ext_resource type="PackedScene" uid="uid://b7eu3auub6drl" path="res://scenes/UI/essence_tracker.tscn" id="4_o0n46"]
+
+[node name="OnePull" type="Control" unique_id=1805745882]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_e7t7o")
+result_scene = ExtResource("2_4tc8u")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=512040442]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BtnBack" type="Button" parent="." unique_id=1025361584]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -8.0
+offset_top = -8.0
+grow_horizontal = 0
+grow_vertical = 0
+theme = ExtResource("2_o0n46")
+text = "BACK"
+
+[node name="EssenceTracker" parent="." unique_id=1451616315 instance=ExtResource("4_o0n46")]
+layout_mode = 1

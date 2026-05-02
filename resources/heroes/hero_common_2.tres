@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://btm2bxgbstn00"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_o4op6"]
+[ext_resource type="Resource" uid="uid://batm5eh63hq2b" path="res://resources/shapes/shape_basic_square.tres" id="2_0q1mn"]
+[ext_resource type="Texture2D" uid="uid://8wfx1rjn81n5" path="res://assets/common_2 icon.png" id="2_6p51o"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="2_yspxi"]
+[ext_resource type="Texture2D" uid="uid://by4c8wulrbdrc" path="res://assets/common_2.jpeg" id="3_0q1mn"]
+
+[resource]
+script = ExtResource("2_yspxi")
+hero_id = 6
+name = "Gren"
+color = Color(0.5529412, 0.2627451, 0.105882354, 1)
+cooldown = 10.0
+icon = ExtResource("2_6p51o")
+portrait = ExtResource("3_0q1mn")
+collision_rects = Array[ExtResource("1_o4op6")]([ExtResource("2_0q1mn")])
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

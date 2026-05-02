@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://ywk7kt61e1sh"]
+
+[ext_resource type="Script" uid="uid://cp1lathoxdfsi" path="res://scripts/battle.gd" id="1_sablh"]
+[ext_resource type="PackedScene" uid="uid://bax8a7lkc05tj" path="res://scenes/UI/attack_instance.tscn" id="2_yj1x7"]
+[ext_resource type="Resource" uid="uid://cvcjp1kk0rfse" path="res://resources/levels/level_01.tres" id="3_vqe63"]
+[ext_resource type="Script" uid="uid://3f4xaq27t3vw" path="res://scenes/UI/battlefield.gd" id="4_ihh0s"]
+[ext_resource type="PackedScene" uid="uid://duco4wxxsdjlv" path="res://scenes/enemies/enemy_spawner.tscn" id="5_pyck0"]
+[ext_resource type="PackedScene" uid="uid://b1ld0rcvsksuc" path="res://scenes/enemies/enemy.tscn" id="6_lsfgn"]
+[ext_resource type="PackedScene" uid="uid://bmqan5h3b1qr" path="res://scenes/UI/attack_preview.tscn" id="7_nhpat"]
+[ext_resource type="PackedScene" uid="uid://c1irp45i2qc1o" path="res://scenes/UI/hero_button.tscn" id="8_fu7w4"]
+[ext_resource type="Resource" uid="uid://dwj4yn2hqwej8" path="res://resources/heroes/hero_square.tres" id="9_okw7b"]
+[ext_resource type="Resource" uid="uid://b288p5r3m7ki2" path="res://resources/heroes/hero_shar.tres" id="10_i8jxl"]
+[ext_resource type="Resource" uid="uid://0e4fr3s7lnkm" path="res://resources/heroes/hero_sweep.tres" id="11_jvqxm"]
+[ext_resource type="Theme" uid="uid://cc70qvvw71of4" path="res://resources/theme.tres" id="12_dxtsq"]
+
+[node name="Battle" type="Node2D" unique_id=718149545]
+script = ExtResource("1_sablh")
+attack_instance_scene = ExtResource("2_yj1x7")
+level_data = ExtResource("3_vqe63")
+
+[node name="Battlefield" type="Node2D" parent="." unique_id=1498191650]
+script = ExtResource("4_ihh0s")
+
+[node name="EnemySpawner" parent="Battlefield" unique_id=369297983 instance=ExtResource("5_pyck0")]
+enemy_scene = ExtResource("6_lsfgn")
+
+[node name="AttackPreview" parent="Battlefield" unique_id=480267775 instance=ExtResource("7_nhpat")]
+
+[node name="UILayer" type="CanvasLayer" parent="." unique_id=539185861]
+
+[node name="UI" type="Control" parent="UILayer" unique_id=1108303601]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="UILayer/UI" unique_id=887988595]
+layout_mode = 0
+offset_top = 980.0
+offset_right = 832.0
+offset_bottom = 1144.0
+
+[node name="HeroRow" type="HBoxContainer" parent="UILayer/UI/CenterContainer" unique_id=886626110]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="HeroButton" parent="UILayer/UI/CenterContainer/HeroRow" unique_id=655510211 instance=ExtResource("8_fu7w4")]
+custom_minimum_size = Vector2(164, 164)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+hero_data = ExtResource("9_okw7b")
+
+[node name="HeroButton2" parent="UILayer/UI/CenterContainer/HeroRow" unique_id=1156537218 instance=ExtResource("8_fu7w4")]
+custom_minimum_size = Vector2(164, 164)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+hero_data = ExtResource("10_i8jxl")
+
+[node name="HeroButton3" parent="UILayer/UI/CenterContainer/HeroRow" unique_id=1622730401 instance=ExtResource("8_fu7w4")]
+custom_minimum_size = Vector2(164, 164)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+hero_data = ExtResource("11_jvqxm")
+
+[node name="StatsDisplay" type="VBoxContainer" parent="UILayer/UI" unique_id=80757749]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -40.0
+offset_bottom = 50.0
+grow_horizontal = 0
+
+[node name="KillsLabel" type="Label" parent="UILayer/UI/StatsDisplay" unique_id=2133986550]
+layout_mode = 2
+theme = ExtResource("12_dxtsq")
+
+[node name="LivesLabel" type="Label" parent="UILayer/UI/StatsDisplay" unique_id=1168083000]
+layout_mode = 2
+theme = ExtResource("12_dxtsq")

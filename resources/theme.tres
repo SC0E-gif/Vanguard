@@ -1,0 +1,20 @@
+[gd_resource type="Theme" format=3 uid="uid://cc70qvvw71of4"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tekt2"]
+bg_color = Color(0.84313726, 0.7372549, 0.13333334, 0.61960787)
+corner_radius_top_left = 85
+corner_radius_top_right = 85
+corner_radius_bottom_right = 85
+corner_radius_bottom_left = 85
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tekt2"]
+
+[resource]
+Button/colors/font_color = Color(0.875, 0.875, 0.875, 1)
+Button/colors/font_outline_color = Color(0, 0, 0, 1)
+Button/constants/outline_size = 15
+Button/font_sizes/font_size = 80
+Button/styles/hover = SubResource("StyleBoxFlat_tekt2")
+Button/styles/normal = SubResource("StyleBoxEmpty_tekt2")
+Label/constants/outline_size = 10
+Label/font_sizes/font_size = 40

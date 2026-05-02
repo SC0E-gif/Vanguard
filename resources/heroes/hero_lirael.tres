@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://bwqrd6ruigm0h"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_0x22i"]
+[ext_resource type="Texture2D" uid="uid://dthnqm1samn0l" path="res://assets/lirael icon.png" id="2_0ux2t"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="2_rgy4r"]
+[ext_resource type="Texture2D" uid="uid://bf674wdcxd78p" path="res://assets/lirael portrait.jpg" id="3_wechx"]
+
+[resource]
+script = ExtResource("2_rgy4r")
+hero_id = 3
+name = "Lirael"
+color = Color(0.87350005, 0.042700224, 0.115800284, 1)
+cooldown = 10.0
+icon = ExtResource("2_0ux2t")
+portrait = ExtResource("3_wechx")
+rarity = 2
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

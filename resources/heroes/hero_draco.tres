@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://c2ov24cw5v3vp"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_4vpnn"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="2_igrk5"]
+[ext_resource type="Texture2D" uid="uid://cf6bio3euoxyw" path="res://assets/draco icon.png" id="2_nktcy"]
+[ext_resource type="Texture2D" uid="uid://b3hw3gjcurj6t" path="res://assets/draco portrait.jpg" id="3_otb2f"]
+
+[resource]
+script = ExtResource("2_igrk5")
+hero_id = 11
+name = "Draco"
+color = Color(0.6588301, 0.03941478, 0.29536256, 1)
+cooldown = 9.0
+icon = ExtResource("2_nktcy")
+portrait = ExtResource("3_otb2f")
+rarity = 2
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

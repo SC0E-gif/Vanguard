@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://dkt2w2x5voxda"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_8kjit"]
+[ext_resource type="Texture2D" uid="uid://bo0x6fappn1mx" path="res://assets/sylvara icon.png" id="2_qtnnl"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="2_y6i7u"]
+[ext_resource type="Texture2D" uid="uid://ctp3vmfljx7vy" path="res://assets/sylvara portrait.jpg" id="3_bbai5"]
+
+[resource]
+script = ExtResource("2_y6i7u")
+hero_id = 10
+name = "Sylvara"
+color = Color(0.046171665, 0.6537154, 0.44323498, 1)
+cooldown = 8.0
+icon = ExtResource("2_qtnnl")
+portrait = ExtResource("3_bbai5")
+rarity = 2
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

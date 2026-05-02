@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://ctigppnp5amx4"]
+
+[ext_resource type="Script" uid="uid://q0rqh6mqp6wx" path="res://scenes/UI/summon.gd" id="1_3bkka"]
+[ext_resource type="Theme" uid="uid://bx48i0renyt7" path="res://resources/battlefield_theme.tres" id="2_nq3cs"]
+[ext_resource type="PackedScene" uid="uid://b7eu3auub6drl" path="res://scenes/UI/essence_tracker.tscn" id="2_pta7j"]
+[ext_resource type="Theme" uid="uid://d0jcm42dx1fip" path="res://resources/menu_theme.tres" id="3_nq3cs"]
+
+[node name="Summon" type="Control" unique_id=343056089]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_3bkka")
+
+[node name="EssenceTracker" parent="." unique_id=1451616315 instance=ExtResource("2_pta7j")]
+layout_mode = 1
+
+[node name="PityTrackers" type="VBoxContainer" parent="." unique_id=308670093]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -114.0
+offset_right = 461.0
+grow_vertical = 0
+
+[node name="RPityTracker" type="Label" parent="PityTrackers" unique_id=515320842]
+layout_mode = 2
+theme = ExtResource("2_nq3cs")
+text = "Pulls Since Rare: 0"
+
+[node name="LPityTracker" type="Label" parent="PityTrackers" unique_id=186676282]
+layout_mode = 2
+theme = ExtResource("2_nq3cs")
+text = "Pulls Since Legendary: 0"
+
+[node name="PullButtons" type="VBoxContainer" parent="." unique_id=1121400082]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BtnPull" type="Button" parent="PullButtons" unique_id=51728080]
+layout_mode = 2
+theme = ExtResource("3_nq3cs")
+text = "Summon x1"
+
+[node name="Btn10Pull" type="Button" parent="PullButtons" unique_id=1955949620]
+layout_mode = 2
+theme = ExtResource("3_nq3cs")
+text = "Summon x10"
+
+[node name="BtnBack" type="Button" parent="." unique_id=596348351]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -8.0
+offset_top = -8.0
+grow_horizontal = 0
+grow_vertical = 0
+theme = ExtResource("3_nq3cs")
+text = "BACK"

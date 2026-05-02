@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://b7eu3auub6drl"]
+
+[ext_resource type="Theme" uid="uid://bx48i0renyt7" path="res://resources/battlefield_theme.tres" id="1_5uy20"]
+[ext_resource type="Script" uid="uid://bjfis6eh6v7ro" path="res://scenes/UI/essence_tracker.gd" id="2_fweb7"]
+
+[node name="EssenceTracker" type="Label" unique_id=1451616315]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -197.0
+offset_bottom = 55.0
+grow_horizontal = 0
+theme = ExtResource("1_5uy20")
+text = "Essence: 0"
+script = ExtResource("2_fweb7")

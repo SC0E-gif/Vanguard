@@ -1,0 +1,12 @@
+[gd_resource type="Theme" format=3 uid="uid://1f3p3rb6swfp"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aptls"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.90090805, 0.8057736, 0.19180906, 1)
+
+[resource]
+Button/styles/pressed = SubResource("StyleBoxFlat_aptls")

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://ono0bmc0uf3v"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_i77n6"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="2_fg4d7"]
+[ext_resource type="Texture2D" uid="uid://miv7dbanb0u6" path="res://assets/common_5 icon.png" id="2_g2fc8"]
+[ext_resource type="Resource" uid="uid://batm5eh63hq2b" path="res://resources/shapes/shape_basic_square.tres" id="2_im25c"]
+[ext_resource type="Texture2D" uid="uid://c4jqniodb8hej" path="res://assets/common_5.jpg" id="3_im25c"]
+
+[resource]
+script = ExtResource("2_fg4d7")
+hero_id = 9
+name = "Rowan"
+color = Color(0.5548931, 0.26180834, 0.10663117, 1)
+cooldown = 10.0
+icon = ExtResource("2_g2fc8")
+portrait = ExtResource("3_im25c")
+collision_rects = Array[ExtResource("1_i77n6")]([ExtResource("2_im25c")])
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"
