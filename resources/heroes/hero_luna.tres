@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://b7kjah8mnsvk1"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_ld60b"]
+[ext_resource type="Resource" uid="uid://batm5eh63hq2b" path="res://resources/shapes/shape_square_150.tres" id="2_mtnci"]
+[ext_resource type="Resource" uid="uid://dlxcewdnbwn71" path="res://resources/shapes/shape_square_150_offsetA.tres" id="3_ld60b"]
+[ext_resource type="Resource" uid="uid://cuflhw77x7a75" path="res://resources/shapes/shape_square_150_offsetB.tres" id="4_x2p8m"]
+[ext_resource type="Resource" uid="uid://cqbrd2r5bkhmo" path="res://resources/shapes/shape_square_150_offsetC.tres" id="5_7wmvh"]
+[ext_resource type="Resource" uid="uid://c5pon5280bch" path="res://resources/shapes/shape_square_150_offsetD.tres" id="6_fhpcw"]
+[ext_resource type="Texture2D" uid="uid://dsxogluymctd0" path="res://assets/portraits/luna copy.png" id="7_mtnci"]
+[ext_resource type="Texture2D" uid="uid://br8j5ltawyokg" path="res://assets/portraits/luna.jpg" id="8_ld60b"]
+[ext_resource type="VideoStream" uid="uid://d2aec4g75u1rm" path="res://assets/pull_animations/luna_pull.ogv" id="9_ld60b"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="10_xkhcj"]
+
+[resource]
+script = ExtResource("10_xkhcj")
+hero_id = 33
+name = "Luna"
+role = "Moon Priestess"
+lore = "The moon doesn't give her power. They have an arrangement. She doesn't discuss the terms."
+color = Color(0.7712844, 0.7845954, 0.8085201, 1)
+cooldown = 10.5
+icon = ExtResource("7_mtnci")
+portrait = ExtResource("8_ld60b")
+collision_rects = Array[ExtResource("1_ld60b")]([ExtResource("2_mtnci"), ExtResource("3_ld60b"), ExtResource("4_x2p8m"), ExtResource("5_7wmvh"), ExtResource("6_fhpcw")])
+rarity = 2
+pull_animation = ExtResource("9_ld60b")
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

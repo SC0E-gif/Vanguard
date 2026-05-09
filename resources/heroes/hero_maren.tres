@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://befkqbqy4bgq5"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_bqdeg"]
+[ext_resource type="Resource" uid="uid://b172kixmxl3kk" path="res://resources/shapes/shape_rect_hor_400_wide.tres" id="2_bqdeg"]
+[ext_resource type="Texture2D" uid="uid://bdkja6vkpldkk" path="res://assets/portraits/maren copy.png" id="3_bqdeg"]
+[ext_resource type="Texture2D" uid="uid://bl1ht6nqem5oe" path="res://assets/portraits/maren.jpg" id="4_8fsym"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="5_txd3i"]
+
+[resource]
+script = ExtResource("5_txd3i")
+hero_id = 16
+name = "Maren"
+role = "Sea Captain"
+lore = "Three ships lost, two mutinies survived, one sea monster that didn't. Maren keeps count."
+color = Color(0.6827248, 0.35666677, 0.27936763, 1)
+cooldown = 11.0
+icon = ExtResource("3_bqdeg")
+portrait = ExtResource("4_8fsym")
+collision_rects = Array[ExtResource("1_bqdeg")]([ExtResource("2_bqdeg")])
+rarity = 1
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

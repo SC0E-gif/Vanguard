@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="LevelData" format=3 uid="uid://dm241wk715a5c"]
+
+[ext_resource type="Script" uid="uid://7758du6uidu8" path="res://scripts/level_data.gd" id="1_0arbn"]
+[ext_resource type="Texture2D" uid="uid://stc7t5lnu8k8" path="res://assets/lvl_7.jpg" id="1_hq7gw"]
+[ext_resource type="Script" uid="uid://d2jdu0m06emda" path="res://scripts/wave_data.gd" id="2_7ds4p"]
+[ext_resource type="Resource" uid="uid://brfw4akyiipef" path="res://resources/levels/wave_7_1.tres" id="3_jkh5u"]
+[ext_resource type="Resource" uid="uid://dgpb5goirhn4s" path="res://resources/levels/wave_7_2.tres" id="4_hq7gw"]
+[ext_resource type="Resource" uid="uid://bxbcpjiv10lv1" path="res://resources/levels/wave_7_3.tres" id="5_eeea0"]
+[ext_resource type="Resource" uid="uid://c6phofsk5ewju" path="res://resources/levels/wave_7_4.tres" id="6_mv65c"]
+[ext_resource type="Resource" uid="uid://cl6gqnvxqcm2" path="res://resources/levels/wave_7_5.tres" id="7_4kikp"]
+
+[resource]
+script = ExtResource("1_0arbn")
+name = "Level Seven"
+level_id = 6
+color = Color(0.82677174, 0.95503515, 0.96360177, 1)
+danger_line = 980.0
+waves = Array[ExtResource("2_7ds4p")]([ExtResource("3_jkh5u"), ExtResource("4_hq7gw"), ExtResource("5_eeea0"), ExtResource("6_mv65c"), ExtResource("7_4kikp")])
+background = ExtResource("1_hq7gw")
+metadata/_custom_type_script = "uid://7758du6uidu8"

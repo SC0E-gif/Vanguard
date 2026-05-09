@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="LevelData" format=3 uid="uid://cotbwrldbpo6o"]
+
+[ext_resource type="Texture2D" uid="uid://b52c8k8qiih4h" path="res://assets/lvl_3.jpg" id="1_gh6o8"]
+[ext_resource type="Script" uid="uid://7758du6uidu8" path="res://scripts/level_data.gd" id="1_lj1ee"]
+[ext_resource type="Script" uid="uid://d2jdu0m06emda" path="res://scripts/wave_data.gd" id="2_gh6o8"]
+[ext_resource type="Resource" uid="uid://gg6k3yyag4uy" path="res://resources/levels/wave_3_1.tres" id="3_lj1ee"]
+[ext_resource type="Resource" uid="uid://btwegrua32iox" path="res://resources/levels/wave_3_2.tres" id="4_gh6o8"]
+[ext_resource type="Resource" uid="uid://dbd2qkjuf16t7" path="res://resources/levels/wave_3_3.tres" id="5_a68ni"]
+
+[resource]
+script = ExtResource("1_lj1ee")
+name = "Level Three"
+level_id = 2
+color = Color(0.9127199, 0.21389186, 0.50188226, 1)
+danger_line = 980.0
+waves = Array[ExtResource("2_gh6o8")]([ExtResource("3_lj1ee"), ExtResource("4_gh6o8"), ExtResource("5_a68ni")])
+two_star_threshold = 800
+three_star_threshold = 1000
+background = ExtResource("1_gh6o8")
+metadata/_custom_type_script = "uid://7758du6uidu8"

@@ -1,13 +1,18 @@
 [gd_resource type="Resource" script_class="LevelData" format=3 uid="uid://cvcjp1kk0rfse"]
 
+[ext_resource type="Texture2D" uid="uid://m8hfq3u3ya4n" path="res://assets/lvl_1_background.jpg" id="1_fejcm"]
 [ext_resource type="Script" uid="uid://7758du6uidu8" path="res://scripts/level_data.gd" id="1_fq8ci"]
 [ext_resource type="Script" uid="uid://d2jdu0m06emda" path="res://scripts/wave_data.gd" id="2_ibu6f"]
-[ext_resource type="Resource" uid="uid://d0rsv8v36v6la" path="res://resources/levels/wave_01.tres" id="3_fejcm"]
-[ext_resource type="Resource" uid="uid://os3bspef0a5w" path="res://resources/levels/wave_02.tres" id="4_ebagn"]
-[ext_resource type="Resource" uid="uid://c7fntmniv0ojl" path="res://resources/levels/wave_03.tres" id="5_yycxe"]
+[ext_resource type="Resource" uid="uid://xqyfkojjebbq" path="res://resources/levels/wave_1_1.tres" id="3_ibu6f"]
+[ext_resource type="Resource" uid="uid://6bfy6etkybki" path="res://resources/levels/wave_1_2.tres" id="4_fejcm"]
+[ext_resource type="Resource" uid="uid://1wcuopjmt787" path="res://resources/levels/wave_1_3.tres" id="5_ebagn"]
 
 [resource]
 script = ExtResource("1_fq8ci")
+name = "Level One"
 danger_line = 980.0
-waves = Array[ExtResource("2_ibu6f")]([ExtResource("3_fejcm"), ExtResource("4_ebagn"), ExtResource("5_yycxe")])
+waves = Array[ExtResource("2_ibu6f")]([ExtResource("3_ibu6f"), ExtResource("4_fejcm"), ExtResource("5_ebagn")])
+two_star_threshold = 800
+three_star_threshold = 1000
+background = ExtResource("1_fejcm")
 metadata/_custom_type_script = "uid://7758du6uidu8"

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dxfjdw40fo6dh"]
+
+[ext_resource type="Script" uid="uid://bl0s47bk68cgp" path="res://scenes/enemies/health_bar.gd" id="1_7khmv"]
+
+[node name="HealthBar" type="Node2D" unique_id=134596790]
+script = ExtResource("1_7khmv")
+
+[node name="Background" type="ColorRect" parent="." unique_id=80564575]
+offset_right = 150.0
+offset_bottom = 20.0
+color = Color(0.26475334, 0.26475334, 0.26475334, 1)
+
+[node name="Fill" type="ColorRect" parent="." unique_id=1424061930]
+offset_right = 150.0
+offset_bottom = 20.0
+color = Color(0.9053845, 0.039249472, 0.24783677, 1)

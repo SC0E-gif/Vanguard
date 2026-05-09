@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="PhaseData" format=3 uid="uid://c5tu3n828bq3c"]
+
+[ext_resource type="Script" uid="uid://c8cs5dtr17ymw" path="res://phase_data.gd" id="1_xgve7"]
+[ext_resource type="Script" uid="uid://d2jdu0m06emda" path="res://scripts/wave_data.gd" id="2_m6gvh"]
+[ext_resource type="Resource" uid="uid://b07i0ahglq61d" path="res://resources/levels/boss_wave_1_1.tres" id="3_m6gvh"]
+
+[resource]
+script = ExtResource("1_xgve7")
+waves = Array[ExtResource("2_m6gvh")]([ExtResource("3_m6gvh")])
+step_size = 18.0
+step_interval = 2.0
+lateral_wobble = 30.0
+phase_visuals = Color(0.72538966, 0.025840001, 0.5917481, 0.5)
+metadata/_custom_type_script = "uid://c8cs5dtr17ymw"

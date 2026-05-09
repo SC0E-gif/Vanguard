@@ -1,0 +1,102 @@
+[gd_scene format=3 uid="uid://bnewknor748q"]
+
+[ext_resource type="Script" uid="uid://dgvgk7112j10a" path="res://scenes/UI/level_results.gd" id="1_q4vxa"]
+[ext_resource type="Texture2D" uid="uid://6di4djiq46ui" path="res://assets/blank_background.jpg" id="2_gop2j"]
+[ext_resource type="Theme" uid="uid://d0jcm42dx1fip" path="res://resources/themes/menu_theme.tres" id="2_sa3dv"]
+[ext_resource type="Theme" uid="uid://bx48i0renyt7" path="res://resources/themes/battlefield_theme.tres" id="3_sa3dv"]
+
+[node name="LevelResults" type="Control" unique_id=2084402187]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_q4vxa")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1961733345]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_gop2j")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1661720562]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 94.0
+offset_right = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1101787355]
+layout_mode = 2
+
+[node name="LevelComplete" type="Label" parent="MarginContainer/VBoxContainer" unique_id=757051628]
+layout_mode = 2
+theme = ExtResource("2_sa3dv")
+text = "SUCCESS"
+horizontal_alignment = 1
+
+[node name="WinLoss" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1613371021]
+layout_mode = 2
+theme = ExtResource("3_sa3dv")
+horizontal_alignment = 1
+
+[node name="Lives Remaining" type="Label" parent="MarginContainer/VBoxContainer" unique_id=558302485]
+layout_mode = 2
+theme = ExtResource("3_sa3dv")
+horizontal_alignment = 1
+
+[node name="TotalKills" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1186393796]
+layout_mode = 2
+theme = ExtResource("3_sa3dv")
+horizontal_alignment = 1
+
+[node name="MostKills" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1335307715]
+layout_mode = 2
+theme = ExtResource("3_sa3dv")
+horizontal_alignment = 1
+
+[node name="HighestMulti" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1677588384]
+layout_mode = 2
+theme = ExtResource("3_sa3dv")
+horizontal_alignment = 1
+
+[node name="EssenceEarned" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1914826139]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme = ExtResource("2_sa3dv")
+theme_override_font_sizes/font_size = 100
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="StarsEarned" type="Label" parent="MarginContainer/VBoxContainer" unique_id=315905977]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme = ExtResource("2_sa3dv")
+theme_override_font_sizes/font_size = 100
+text = "☆☆☆"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="BtnBack" type="Button" parent="." unique_id=1855402410]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -8.0
+offset_top = -8.0
+grow_horizontal = 0
+grow_vertical = 0
+theme = ExtResource("2_sa3dv")
+text = "BACK"

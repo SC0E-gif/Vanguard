@@ -43,17 +43,26 @@ func _draw():
 	
 	var hero_color = current_hero_data.color
 	var is_cancelled = global_position.y > LevelManager.current_level.danger_line
-	var fill_color = Color(.5, .5, .5, .4) if is_cancelled else Color(hero_color.r, hero_color.g, hero_color.b, 0.4)
+	var fill_color = Color(.5, .5, .5, .6) if is_cancelled else Color(hero_color.r, hero_color.g, hero_color.b, 0.6)
 	var line_color = Color(.5, .5, .5) if is_cancelled else hero_color
 	
 	if current_hero_data.polygon_points.size() > 0:
 		draw_polygon(current_hero_data.polygon_points, [fill_color])
 		draw_polyline(current_hero_data.polygon_points, line_color, 1.0, true)
 	else:
-		for rect_data in current_hero_data.collision_rects:
-			var rect = Rect2(
-				rect_data.offset - rect_data.size / 2.0,
-				rect_data.size
-			)
-			draw_rect(rect, fill_color, true)
-			draw_rect(rect, line_color, false)
+		for shape_data in current_hero_data.collision_rects:
+			if shape_data.is_circle:
+				draw_circle(shape_data.offset, shape_data.size.x / 2.0, fill_color)
+				draw_arc(shape_data.offset, shape_data.size.x / 2.0, 0, TAU, 32, line_color, 1.0)
+			elif shape_data.polygon_points.size() > 0:
+				draw_polygon(shape_data.polygon_points, [fill_color])
+				draw_polyline(shape_data.polygon_points, line_color, 1.0, true)
+			else: #its a rectangle
+				var rect = Rect2(
+					shape_data.offset - shape_data.size / 2.0,
+					shape_data.size
+				)
+				draw_set_transform(rect.get_center(), deg_to_rad(shape_data.rotation_degrees))
+				draw_rect(Rect2(-shape_data.size / 2, shape_data.size), fill_color, true)
+				draw_rect(Rect2(-shape_data.size / 2, shape_data.size), line_color, false)
+				draw_set_transform(Vector2.ZERO, 0)

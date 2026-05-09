@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BossData" format=3 uid="uid://cyk7x6iir1lbv"]
+
+[ext_resource type="Script" uid="uid://c8cs5dtr17ymw" path="res://phase_data.gd" id="1_0yfbk"]
+[ext_resource type="Script" uid="uid://cyxv6cc3oswkn" path="res://boss_data.gd" id="2_q1rpd"]
+[ext_resource type="Resource" uid="uid://cvyauelfjl71x" path="res://resources/enemies/phase_1_1.tres" id="2_qhxlb"]
+[ext_resource type="Resource" uid="uid://c5tu3n828bq3c" path="res://resources/enemies/phase_1_2.tres" id="3_cx4u0"]
+[ext_resource type="SpriteFrames" uid="uid://bl3vloyn34d1b" path="res://resources/sprites/boss_1.tres" id="5_cx4u0"]
+
+[resource]
+script = ExtResource("2_q1rpd")
+phases = Array[ExtResource("1_0yfbk")]([ExtResource("2_qhxlb"), ExtResource("3_cx4u0")])
+sprite_frames = ExtResource("5_cx4u0")
+metadata/_custom_type_script = "uid://cyxv6cc3oswkn"

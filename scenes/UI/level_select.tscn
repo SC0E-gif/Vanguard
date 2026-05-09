@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://xpuvytsfst3b"]
+
+[ext_resource type="Script" uid="uid://0hpc6rdwvogu" path="res://scenes/UI/level_select.gd" id="1_ycsi5"]
+[ext_resource type="PackedScene" uid="uid://dvsrlcge8bbv1" path="res://scenes/UI/btn_lvl_select.tscn" id="2_hoiyx"]
+[ext_resource type="Texture2D" uid="uid://ck43h5o1aomp" path="res://assets/level_select.jpg" id="3_0i6e4"]
+[ext_resource type="Theme" uid="uid://d0jcm42dx1fip" path="res://resources/themes/menu_theme.tres" id="3_1fmgh"]
+
+[node name="LevelSelect" type="Control" unique_id=521210408]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ycsi5")
+level_card = ExtResource("2_hoiyx")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=492622415]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_0i6e4")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="." unique_id=1379731282]
+visible = false
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -44.5
+offset_right = 44.5
+offset_bottom = 23.0
+grow_horizontal = 2
+theme = ExtResource("3_1fmgh")
+text = "Level Select"
+horizontal_alignment = 1
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=980997449]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.15064102
+anchor_right = 0.9951923
+anchor_bottom = 0.9551282
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CenterContainer" unique_id=1019567309]
+clip_contents = false
+custom_minimum_size = Vector2(750, 900)
+layout_mode = 2
+
+[node name="GridContainer" type="GridContainer" parent="CenterContainer/ScrollContainer" unique_id=280978134]
+layout_mode = 2
+mouse_filter = 2
+columns = 3
+
+[node name="BtnBack" type="Button" parent="." unique_id=2139503058]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -8.0
+offset_top = -8.0
+grow_horizontal = 0
+grow_vertical = 0
+theme = ExtResource("3_1fmgh")
+text = "BACK"
+
+[node name="BtnPlay" type="Button" parent="." unique_id=1799832231]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -145.0
+offset_right = 249.0
+grow_vertical = 0
+theme = ExtResource("3_1fmgh")
+theme_override_font_sizes/font_size = 100
+disabled = true
+text = "PLAY"

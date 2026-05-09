@@ -1,0 +1,30 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bqj65tqwp65"]
+
+[ext_resource type="Texture2D" uid="uid://cly5htvln0kod" path="res://resources/sprites/orange_ooze/1.jpeg" id="1_8ggeu"]
+[ext_resource type="Texture2D" uid="uid://cdntt2tao81bn" path="res://resources/sprites/orange_ooze/2.jpeg" id="2_4sm41"]
+[ext_resource type="Texture2D" uid="uid://dmnt3p1q25v1q" path="res://resources/sprites/orange_ooze/3.jpeg" id="3_j3bl6"]
+[ext_resource type="Texture2D" uid="uid://csfp7swngkcfa" path="res://resources/sprites/orange_ooze/4.jpeg" id="4_xqr68"]
+[ext_resource type="Texture2D" uid="uid://mr538pmwy6vw" path="res://resources/sprites/orange_ooze/5.jpeg" id="5_drkai"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_8ggeu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_4sm41")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_j3bl6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_xqr68")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_drkai")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]

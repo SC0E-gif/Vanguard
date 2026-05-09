@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://dk4qsj781v3tg"]
 
 [ext_resource type="Script" uid="uid://cftnlwxt3wbjc" path="res://scenes/UI/roster.gd" id="1_5ybby"]
-[ext_resource type="Theme" uid="uid://d0jcm42dx1fip" path="res://resources/menu_theme.tres" id="2_kqgoy"]
+[ext_resource type="Theme" uid="uid://d0jcm42dx1fip" path="res://resources/themes/menu_theme.tres" id="2_kqgoy"]
+[ext_resource type="PackedScene" uid="uid://jndbs6hrpt2n" path="res://scenes/UI/btn_hero_select.tscn" id="2_pmy0y"]
+[ext_resource type="Texture2D" uid="uid://b0hce0nc66t6f" path="res://assets/roster.jpg" id="3_pmy0y"]
 
 [node name="Roster" type="Control" unique_id=1863405705]
 layout_mode = 3
@@ -11,6 +13,53 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_5ybby")
+hero_card = ExtResource("2_pmy0y")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=570011282]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_pmy0y")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1970588705]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.19551282
+anchor_right = 1.0
+anchor_bottom = 0.95
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CenterContainer" unique_id=122712252]
+clip_contents = false
+custom_minimum_size = Vector2(750, 900)
+layout_mode = 2
+
+[node name="GridContainer" type="GridContainer" parent="CenterContainer/ScrollContainer" unique_id=538824830]
+layout_mode = 2
+mouse_filter = 2
+columns = 3
+
+[node name="Label" type="Label" parent="." unique_id=2074040098]
+visible = false
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -357.5
+offset_right = 357.5
+offset_bottom = 178.0
+grow_horizontal = 2
+theme = ExtResource("2_kqgoy")
+text = "Roster"
+horizontal_alignment = 1
 
 [node name="BtnBack" type="Button" parent="." unique_id=435502463]
 layout_mode = 1
@@ -19,8 +68,8 @@ anchor_left = 1.0
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -8.0
-offset_top = -8.0
+offset_left = -112.0
+offset_top = -63.0
 grow_horizontal = 0
 grow_vertical = 0
 theme = ExtResource("2_kqgoy")

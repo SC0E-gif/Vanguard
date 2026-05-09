@@ -2,7 +2,8 @@
 
 [ext_resource type="Script" uid="uid://corvfryp2xmph" path="res://scenes/UI/hero_select.gd" id="1_46wrb"]
 [ext_resource type="PackedScene" uid="uid://jndbs6hrpt2n" path="res://scenes/UI/btn_hero_select.tscn" id="2_htqyj"]
-[ext_resource type="Theme" uid="uid://d0jcm42dx1fip" path="res://resources/menu_theme.tres" id="3_8kjea"]
+[ext_resource type="Theme" uid="uid://d0jcm42dx1fip" path="res://resources/themes/menu_theme.tres" id="3_8kjea"]
+[ext_resource type="Texture2D" uid="uid://dummnskme1okr" path="res://assets/hero_select.jpg" id="3_htqyj"]
 
 [node name="HeroSelect" type="Control" unique_id=521210408]
 layout_mode = 3
@@ -14,7 +15,19 @@ grow_vertical = 2
 script = ExtResource("1_46wrb")
 hero_card = ExtResource("2_htqyj")
 
+[node name="TextureRect" type="TextureRect" parent="." unique_id=2017766554]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_htqyj")
+expand_mode = 1
+stretch_mode = 4
+
 [node name="Label" type="Label" parent="." unique_id=1379731282]
+visible = false
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -30,9 +43,9 @@ horizontal_alignment = 1
 [node name="CenterContainer" type="CenterContainer" parent="." unique_id=980997449]
 layout_mode = 1
 anchors_preset = -1
-anchor_top = 0.118589744
+anchor_top = 0.16025642
 anchor_right = 0.9951923
-anchor_bottom = 1.0
+anchor_bottom = 0.9519231
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
@@ -40,7 +53,7 @@ metadata/_edit_use_anchors_ = true
 
 [node name="ScrollContainer" type="ScrollContainer" parent="CenterContainer" unique_id=1019567309]
 clip_contents = false
-custom_minimum_size = Vector2(750, 1100)
+custom_minimum_size = Vector2(750, 900)
 layout_mode = 2
 
 [node name="GridContainer" type="GridContainer" parent="CenterContainer/ScrollContainer" unique_id=280978134]

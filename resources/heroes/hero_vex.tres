@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://r751y7lfsqf5"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_bwmgm"]
+[ext_resource type="Resource" uid="uid://f0hv4itkkinu" path="res://resources/shapes/shape_rect_500_rot-45.tres" id="2_wubiy"]
+[ext_resource type="Texture2D" uid="uid://dhfuye5rn4gic" path="res://assets/portraits/vex copy.png" id="3_wubiy"]
+[ext_resource type="Texture2D" uid="uid://38wdxna2yh17" path="res://assets/portraits/vex.jpg" id="4_etan5"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="5_h6x37"]
+
+[resource]
+script = ExtResource("5_h6x37")
+hero_id = 23
+name = "Vex"
+role = "Trickster"
+lore = "Is he on your side? He's not entirely sure himself. Keeps things interesting."
+color = Color(0.18960536, 0.29608378, 0.4429212, 1)
+cooldown = 9.0
+icon = ExtResource("3_wubiy")
+portrait = ExtResource("4_etan5")
+collision_rects = Array[ExtResource("1_bwmgm")]([ExtResource("2_wubiy")])
+rarity = 1
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

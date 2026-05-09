@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="WaveData" format=3 uid="uid://thsdy2meydg7"]
+
+[ext_resource type="Script" uid="uid://dlxkk7r7en1sx" path="res://scripts/enemy_data.gd" id="1_k33t0"]
+[ext_resource type="Resource" uid="uid://cd40e6qwtcofg" path="res://resources/enemies/enemy_basic.tres" id="2_g4pw5"]
+[ext_resource type="Script" uid="uid://d2jdu0m06emda" path="res://scripts/wave_data.gd" id="3_lipuj"]
+
+[resource]
+script = ExtResource("3_lipuj")
+enemy_types = Array[ExtResource("1_k33t0")]([ExtResource("2_g4pw5")])
+enemy_count = 10
+spawn_interval = 0.1
+lane_count = 10
+metadata/_custom_type_script = "uid://d2jdu0m06emda"

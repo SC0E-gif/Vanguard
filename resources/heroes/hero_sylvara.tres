@@ -1,17 +1,23 @@
-[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://dkt2w2x5voxda"]
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://bh5fuqm63l0h3"]
 
 [ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_8kjit"]
 [ext_resource type="Texture2D" uid="uid://bo0x6fappn1mx" path="res://assets/sylvara icon.png" id="2_qtnnl"]
+[ext_resource type="Resource" uid="uid://dos67po8givo6" path="res://resources/shapes/shape_rect_400_rot45_offsetA.tres" id="2_wihj2"]
 [ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="2_y6i7u"]
 [ext_resource type="Texture2D" uid="uid://ctp3vmfljx7vy" path="res://assets/sylvara portrait.jpg" id="3_bbai5"]
+[ext_resource type="Resource" uid="uid://dmep8f0iekgja" path="res://resources/shapes/shape_rect_400_rot-45_offsetA.tres" id="3_mpyx1"]
 
 [resource]
 script = ExtResource("2_y6i7u")
-hero_id = 10
+hero_id = 3
 name = "Sylvara"
+role = "Ranger"
+lore = "The forest doesn't hide her. She hides in it. There's a difference, and it will cost you."
 color = Color(0.046171665, 0.6537154, 0.44323498, 1)
-cooldown = 8.0
+cooldown = 10.5
 icon = ExtResource("2_qtnnl")
 portrait = ExtResource("3_bbai5")
-rarity = 2
+collision_rects = Array[ExtResource("1_8kjit")]([ExtResource("2_wihj2"), ExtResource("3_mpyx1")])
+polygon_points = PackedVector2Array(0, -70.7, 282.8, 212.1, 212.1, 282.8, 0, 70.7, -212.1, 282.8, -282.8, 212.1)
+rarity = 1
 metadata/_custom_type_script = "uid://blgjmbiw15bv7"

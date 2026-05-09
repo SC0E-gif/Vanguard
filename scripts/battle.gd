@@ -8,11 +8,12 @@ extends Node2D
 @onready var btn_2 = $UILayer/UI/CenterContainer/HeroRow/HeroButton2
 @onready var btn_3 = $UILayer/UI/CenterContainer/HeroRow/HeroButton3
 @export var attack_instance_scene: PackedScene
-@export var level_data: LevelData
+
+var level_data : LevelData = null
 
 func _ready() -> void:
-	LevelManager.current_level = level_data
 	LevelManager.setup()
+	$Background.texture = LevelManager.current_level.background
 	$Battlefield.call_deferred("queue_redraw")
 	SignalBus.hero_activated.connect(_on_hero_activated)
 	SignalBus.attack_confirmed.connect(_on_attack_confirmed)
@@ -59,4 +60,3 @@ func _on_kill_registered(total_kills: int):
 	
 func _on_game_over():
 	print("GAME OVER")
-	get_tree().paused = true

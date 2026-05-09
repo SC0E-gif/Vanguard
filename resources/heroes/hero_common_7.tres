@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://chxcoorixgptd"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_jcwva"]
+[ext_resource type="Resource" uid="uid://cx5stmy7w2h5r" path="res://resources/shapes/shape_circle_150.tres" id="3_3jp4a"]
+[ext_resource type="Texture2D" uid="uid://dfrtdy48dbylw" path="res://assets/common_3 icon.png" id="4_3jp4a"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="5_inc1h"]
+[ext_resource type="Texture2D" uid="uid://dtqlsyi0f8ad5" path="res://assets/common_3.jpg" id="5_mo3i1"]
+
+[resource]
+script = ExtResource("5_inc1h")
+hero_id = 2
+name = "Anna"
+role = "Archer"
+lore = "She learned to shoot before she learned to read. Never saw much reason to change that priority."
+color = Color(0.6751295, 0.26210204, 0.27508113, 1)
+cooldown = 8.5
+icon = ExtResource("4_3jp4a")
+portrait = ExtResource("5_mo3i1")
+collision_rects = Array[ExtResource("1_jcwva")]([ExtResource("3_3jp4a")])
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

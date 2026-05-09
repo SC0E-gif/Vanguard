@@ -2,21 +2,29 @@
 
 [ext_resource type="Script" uid="uid://cp1lathoxdfsi" path="res://scripts/battle.gd" id="1_sablh"]
 [ext_resource type="PackedScene" uid="uid://bax8a7lkc05tj" path="res://scenes/UI/attack_instance.tscn" id="2_yj1x7"]
-[ext_resource type="Resource" uid="uid://cvcjp1kk0rfse" path="res://resources/levels/level_01.tres" id="3_vqe63"]
+[ext_resource type="Texture2D" uid="uid://m8hfq3u3ya4n" path="res://assets/lvl_1_background.jpg" id="4_2v11q"]
 [ext_resource type="Script" uid="uid://3f4xaq27t3vw" path="res://scenes/UI/battlefield.gd" id="4_ihh0s"]
 [ext_resource type="PackedScene" uid="uid://duco4wxxsdjlv" path="res://scenes/enemies/enemy_spawner.tscn" id="5_pyck0"]
 [ext_resource type="PackedScene" uid="uid://b1ld0rcvsksuc" path="res://scenes/enemies/enemy.tscn" id="6_lsfgn"]
 [ext_resource type="PackedScene" uid="uid://bmqan5h3b1qr" path="res://scenes/UI/attack_preview.tscn" id="7_nhpat"]
 [ext_resource type="PackedScene" uid="uid://c1irp45i2qc1o" path="res://scenes/UI/hero_button.tscn" id="8_fu7w4"]
-[ext_resource type="Resource" uid="uid://dwj4yn2hqwej8" path="res://resources/heroes/hero_square.tres" id="9_okw7b"]
-[ext_resource type="Resource" uid="uid://b288p5r3m7ki2" path="res://resources/heroes/hero_shar.tres" id="10_i8jxl"]
-[ext_resource type="Resource" uid="uid://0e4fr3s7lnkm" path="res://resources/heroes/hero_sweep.tres" id="11_jvqxm"]
-[ext_resource type="Theme" uid="uid://cc70qvvw71of4" path="res://resources/theme.tres" id="12_dxtsq"]
+[ext_resource type="Theme" uid="uid://cc70qvvw71of4" path="res://resources/themes/theme.tres" id="12_dxtsq"]
 
 [node name="Battle" type="Node2D" unique_id=718149545]
 script = ExtResource("1_sablh")
 attack_instance_scene = ExtResource("2_yj1x7")
-level_data = ExtResource("3_vqe63")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1795705843]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 832.0
+offset_bottom = 1248.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_2v11q")
+expand_mode = 1
+stretch_mode = 4
 
 [node name="Battlefield" type="Node2D" parent="." unique_id=1498191650]
 script = ExtResource("4_ihh0s")
@@ -54,21 +62,18 @@ custom_minimum_size = Vector2(164, 164)
 layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 4
-hero_data = ExtResource("9_okw7b")
 
 [node name="HeroButton2" parent="UILayer/UI/CenterContainer/HeroRow" unique_id=1156537218 instance=ExtResource("8_fu7w4")]
 custom_minimum_size = Vector2(164, 164)
 layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 4
-hero_data = ExtResource("10_i8jxl")
 
 [node name="HeroButton3" parent="UILayer/UI/CenterContainer/HeroRow" unique_id=1622730401 instance=ExtResource("8_fu7w4")]
 custom_minimum_size = Vector2(164, 164)
 layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 4
-hero_data = ExtResource("11_jvqxm")
 
 [node name="StatsDisplay" type="VBoxContainer" parent="UILayer/UI" unique_id=80757749]
 layout_mode = 1

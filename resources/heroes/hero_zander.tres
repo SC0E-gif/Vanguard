@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://dw23wmgid71mf"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_g5qlq"]
+[ext_resource type="Resource" uid="uid://lyluk08dp58l" path="res://resources/shapes/shape_rect_ver_600.tres" id="2_g5qlq"]
+[ext_resource type="Texture2D" uid="uid://coikhqrl6xusw" path="res://assets/portraits/zander copy.png" id="3_g5qlq"]
+[ext_resource type="Texture2D" uid="uid://bbspx41o8g7g8" path="res://assets/portraits/zander.jpg" id="4_xenly"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="5_bs3n3"]
+
+[resource]
+script = ExtResource("5_bs3n3")
+name = "Zander"
+role = "Drifter"
+lore = "Comes from nowhere. Heading somewhere. Won't say where. Hasn't decided yet."
+color = Color(0.140329, 0.2727506, 0.1935229, 1)
+cooldown = 10.0
+icon = ExtResource("3_g5qlq")
+portrait = ExtResource("4_xenly")
+collision_rects = Array[ExtResource("1_g5qlq")]([ExtResource("2_g5qlq")])
+rarity = 1
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

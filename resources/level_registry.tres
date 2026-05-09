@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="LevelRegistry" format=3 uid="uid://j8v3dyuatw5b"]
+
+[ext_resource type="Script" uid="uid://7758du6uidu8" path="res://scripts/level_data.gd" id="1_sayoa"]
+[ext_resource type="Script" uid="uid://c8nxt2njhimrf" path="res://scripts/level_registry.gd" id="2_8lnyb"]
+[ext_resource type="Resource" uid="uid://djqedqgi7svit" path="res://resources/levels/level_02.tres" id="3_81y7l"]
+[ext_resource type="Resource" uid="uid://cvcjp1kk0rfse" path="res://resources/levels/level_01.tres" id="3_jctps"]
+[ext_resource type="Resource" uid="uid://cotbwrldbpo6o" path="res://resources/levels/level_03.tres" id="4_ad75l"]
+[ext_resource type="Resource" uid="uid://cw2xhxa0bxkta" path="res://resources/levels/level_04.tres" id="5_4w6xr"]
+[ext_resource type="Resource" uid="uid://mj2x42f1gevo" path="res://resources/levels/level_05.tres" id="6_1eiuw"]
+[ext_resource type="Resource" uid="uid://qxses7lj544w" path="res://resources/levels/level_06.tres" id="7_jcqsh"]
+[ext_resource type="Resource" uid="uid://dm241wk715a5c" path="res://resources/levels/level_07.tres" id="8_h65my"]
+[ext_resource type="Resource" uid="uid://3g2gkkrliprs" path="res://resources/levels/level_08.tres" id="9_mefug"]
+[ext_resource type="Resource" uid="uid://bqtr35uawaaaw" path="res://resources/levels/level_09.tres" id="10_ihmfn"]
+[ext_resource type="Resource" uid="uid://dartcvfggjq7k" path="res://resources/levels/level_10.tres" id="11_p8im7"]
+
+[resource]
+script = ExtResource("2_8lnyb")
+level_registry = Array[ExtResource("1_sayoa")]([ExtResource("3_jctps"), ExtResource("3_81y7l"), ExtResource("4_ad75l"), ExtResource("5_4w6xr"), ExtResource("6_1eiuw"), ExtResource("7_jcqsh"), ExtResource("8_h65my"), ExtResource("9_mefug"), ExtResource("10_ihmfn"), ExtResource("11_p8im7")])
+metadata/_custom_type_script = "uid://c8nxt2njhimrf"

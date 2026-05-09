@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://cwo7c4fgosse6"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_3ppta"]
+[ext_resource type="Resource" uid="uid://b1fw56dnmsc74" path="res://resources/shapes/shape_circle_200.tres" id="3_6wkvw"]
+[ext_resource type="Texture2D" uid="uid://d2khdurl81fng" path="res://assets/portraits/petra copy.png" id="4_6wkvw"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="5_3mo25"]
+[ext_resource type="Texture2D" uid="uid://b2g4gvs3y8j03" path="res://assets/portraits/petra.jpg" id="5_ldkfv"]
+
+[resource]
+script = ExtResource("5_3mo25")
+hero_id = 12
+name = "Petra"
+role = "Slinger"
+lore = "Laughed out of the archery corps. Had the last laugh anyway."
+color = Color(0.11757434, 0.25005046, 0.25646877, 1)
+cooldown = 12.0
+icon = ExtResource("4_6wkvw")
+portrait = ExtResource("5_ldkfv")
+collision_rects = Array[ExtResource("1_3ppta")]([ExtResource("3_6wkvw")])
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://bh5u23h4mv5un"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_u3wcx"]
+[ext_resource type="Resource" uid="uid://mb10udbu2882" path="res://resources/shapes/shape_rect_500_rot45.tres" id="2_u3wcx"]
+[ext_resource type="Texture2D" uid="uid://c16ob3gpdgvcg" path="res://assets/portraits/vesper copy.png" id="3_u3wcx"]
+[ext_resource type="Texture2D" uid="uid://re01td1ku3lb" path="res://assets/portraits/vesper.jpg" id="4_2bfrr"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="5_kjxme"]
+
+[resource]
+script = ExtResource("5_kjxme")
+hero_id = 22
+name = "Vesper"
+role = "Assassin"
+lore = "Operates exclusively between dusk and dawn. Nobody's sure what she does with the rest of her time."
+color = Color(0.6512414, 0.5029742, 0.73860604, 1)
+cooldown = 9.0
+icon = ExtResource("3_u3wcx")
+portrait = ExtResource("4_2bfrr")
+collision_rects = Array[ExtResource("1_u3wcx")]([ExtResource("2_u3wcx")])
+rarity = 1
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

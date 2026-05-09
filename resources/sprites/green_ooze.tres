@@ -1,0 +1,50 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bcfmo24erjmhj"]
+
+[ext_resource type="Texture2D" uid="uid://b2o0qf23lunuv" path="res://resources/sprites/green_ooze/1.jpeg" id="1_iivvp"]
+[ext_resource type="Texture2D" uid="uid://vyq3c5bqll52" path="res://resources/sprites/green_ooze/2.jpeg" id="2_rsflg"]
+[ext_resource type="Texture2D" uid="uid://cjh5v16p8ibjw" path="res://resources/sprites/green_ooze/3.jpeg" id="3_w2wvc"]
+[ext_resource type="Texture2D" uid="uid://c0acr1f3ahi7a" path="res://resources/sprites/green_ooze/4.jpeg" id="4_u1qnk"]
+[ext_resource type="Texture2D" uid="uid://7j441lqa6kx6" path="res://resources/sprites/green_ooze/5.jpeg" id="5_pijtt"]
+[ext_resource type="Texture2D" uid="uid://wmlewaead1gj" path="res://resources/sprites/green_ooze/6.jpeg" id="6_mbbur"]
+[ext_resource type="Texture2D" uid="uid://fppuea1dpufn" path="res://resources/sprites/green_ooze/7.jpeg" id="7_dnxbh"]
+[ext_resource type="Texture2D" uid="uid://ddo6u1nqmgwtm" path="res://resources/sprites/green_ooze/8.jpeg" id="8_mngrq"]
+[ext_resource type="Texture2D" uid="uid://dwvwv7qv6dkpm" path="res://resources/sprites/green_ooze/9.jpeg" id="9_qc1rw"]
+[ext_resource type="Texture2D" uid="uid://x1kyxsb04v2r" path="res://resources/sprites/green_ooze/10.jpeg" id="10_dxoaq"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_iivvp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_rsflg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_w2wvc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_u1qnk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_pijtt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_mbbur")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_dnxbh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_mngrq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_qc1rw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_dxoaq")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]

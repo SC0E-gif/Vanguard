@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="ShapeRect" format=3 uid="uid://c718tbg5dk7ua"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_f23xf"]
+
+[resource]
+script = ExtResource("1_f23xf")
+size = Vector2(400, 400)
+polygon_points = PackedVector2Array(0, 0, 0, -200, 141.4, -341.4, 141.4, -141.4)
+metadata/_custom_type_script = "uid://befm5e46bd2ln"

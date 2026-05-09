@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://bru14r28lpid4"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_o4eux"]
+[ext_resource type="Resource" uid="uid://f7p47tach16o" path="res://resources/shapes/shape_square_175.tres" id="3_uageb"]
+[ext_resource type="Texture2D" uid="uid://bmcjkhxwb2kvk" path="res://assets/portraits/calla copy.png" id="4_uageb"]
+[ext_resource type="Texture2D" uid="uid://fr0lpvu38lqm" path="res://assets/portraits/calla.jpg" id="5_bivrg"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="5_l6llb"]
+
+[resource]
+script = ExtResource("5_l6llb")
+hero_id = 14
+name = "Calla"
+role = "Acolyte"
+lore = "First year of her studies. Already better than most graduates. Trying not to let it show."
+color = Color(0.4791531, 0.7217008, 0.7654604, 1)
+cooldown = 12.0
+icon = ExtResource("4_uageb")
+portrait = ExtResource("5_bivrg")
+collision_rects = Array[ExtResource("1_o4eux")]([ExtResource("3_uageb")])
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

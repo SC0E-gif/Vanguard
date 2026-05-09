@@ -1,0 +1,30 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://d02evt8bd6578"]
+
+[ext_resource type="Texture2D" uid="uid://bf66byyxj0rj4" path="res://resources/sprites/armored_goblin/1.jpeg" id="1_2cd6q"]
+[ext_resource type="Texture2D" uid="uid://c5neys6lgs5iw" path="res://resources/sprites/armored_goblin/2.jpeg" id="2_871d2"]
+[ext_resource type="Texture2D" uid="uid://dnxb7yq2qrssi" path="res://resources/sprites/armored_goblin/3.jpeg" id="3_bprey"]
+[ext_resource type="Texture2D" uid="uid://b8t0xy34d411d" path="res://resources/sprites/armored_goblin/4.jpeg" id="4_d3nr1"]
+[ext_resource type="Texture2D" uid="uid://dpief74xf3lf6" path="res://resources/sprites/armored_goblin/5.jpeg" id="5_qj4n0"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_2cd6q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_871d2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_bprey")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_d3nr1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_qj4n0")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]

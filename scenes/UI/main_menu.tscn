@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://ct87lg3v3jgt5"]
 
-[ext_resource type="Theme" uid="uid://d0jcm42dx1fip" path="res://resources/menu_theme.tres" id="1_qwnig"]
+[ext_resource type="Theme" uid="uid://d0jcm42dx1fip" path="res://resources/themes/menu_theme.tres" id="1_qwnig"]
 [ext_resource type="Script" uid="uid://dk3bwhanwvo2s" path="res://scenes/UI/main_menu.gd" id="1_yonvy"]
+[ext_resource type="Texture2D" uid="uid://dcgjw0vp5yh7s" path="res://assets/title.jpg" id="2_5jstl"]
 
 [node name="MainMenu" type="Control" unique_id=1455674024]
 layout_mode = 3
@@ -12,7 +13,19 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_yonvy")
 
+[node name="TextureRect" type="TextureRect" parent="." unique_id=526330670]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_5jstl")
+expand_mode = 1
+stretch_mode = 4
+
 [node name="Label" type="Label" parent="." unique_id=240329238]
+visible = false
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5

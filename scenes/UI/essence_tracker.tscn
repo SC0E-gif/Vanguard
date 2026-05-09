@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b7eu3auub6drl"]
 
-[ext_resource type="Theme" uid="uid://bx48i0renyt7" path="res://resources/battlefield_theme.tres" id="1_5uy20"]
+[ext_resource type="Theme" uid="uid://bx48i0renyt7" path="res://resources/themes/battlefield_theme.tres" id="1_5uy20"]
 [ext_resource type="Script" uid="uid://bjfis6eh6v7ro" path="res://scenes/UI/essence_tracker.gd" id="2_fweb7"]
 
 [node name="EssenceTracker" type="Label" unique_id=1451616315]

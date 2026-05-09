@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://cdcxu5e8tly07"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_8kjit"]
+[ext_resource type="Resource" uid="uid://ddqpm5qdwpdwj" path="res://resources/shapes/shape_tri_400_up.tres" id="2_8px25"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="2_y6i7u"]
+[ext_resource type="Texture2D" uid="uid://xrft816wxvbc" path="res://assets/portraits/mordain copy.png" id="3_8px25"]
+[ext_resource type="Texture2D" uid="uid://y1phn88vdlos" path="res://assets/portraits/mordain.jpg" id="4_xxqsa"]
+
+[resource]
+script = ExtResource("2_y6i7u")
+hero_id = 19
+name = "Mordain"
+role = "Battle Mage"
+lore = "Uses magic as a weapon, not a tool. His colleagues disapprove. His enemies disapprove louder, briefly."
+color = Color(0.62764823, 0.53455514, 0.83360046, 1)
+cooldown = 10.5
+icon = ExtResource("3_8px25")
+portrait = ExtResource("4_xxqsa")
+collision_rects = Array[ExtResource("1_8kjit")]([ExtResource("2_8px25")])
+rarity = 1
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

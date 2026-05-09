@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="ShapeRect" format=3 uid="uid://dm0c5hay1or5w"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_1v5y4"]
+
+[resource]
+script = ExtResource("1_1v5y4")
+size = Vector2(250, 100)
+metadata/_custom_type_script = "uid://befm5e46bd2ln"

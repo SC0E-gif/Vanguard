@@ -1,9 +1,10 @@
 [gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://cd40e6qwtcofg"]
 
 [ext_resource type="Script" uid="uid://dlxkk7r7en1sx" path="res://scripts/enemy_data.gd" id="1_pkdsl"]
+[ext_resource type="SpriteFrames" uid="uid://dvtqwfy5f7j18" path="res://resources/sprites/goblin_walking.tres" id="2_dqcrb"]
 
 [resource]
 script = ExtResource("1_pkdsl")
-step_size = 40.0
-step_interval = 1.25
+hp_visuals = Array[Color]([Color(1, 0, 0, 0.5)])
+sprite_frames = ExtResource("2_dqcrb")
 metadata/_custom_type_script = "uid://dlxkk7r7en1sx"

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://dou7qfgwsu8oo"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_y8kkd"]
+[ext_resource type="Resource" uid="uid://b00gbqey4754v" path="res://resources/shapes/shape_wingA.tres" id="2_y8kkd"]
+[ext_resource type="Resource" uid="uid://cd8fae5jyh2k7" path="res://resources/shapes/shape_wingB.tres" id="3_hown8"]
+[ext_resource type="Texture2D" uid="uid://cxkvllm7oaoo6" path="res://assets/portraits/sera copy.png" id="4_y8kkd"]
+[ext_resource type="Texture2D" uid="uid://diilyq4cr5hjx" path="res://assets/portraits/sera.jpg" id="5_hown8"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="6_c0we5"]
+[ext_resource type="VideoStream" uid="uid://b5gve411n0p1e" path="res://assets/pull_animations/sera_pull.ogv" id="6_hown8"]
+
+[resource]
+script = ExtResource("6_c0we5")
+hero_id = 26
+name = "Sera"
+role = "Angel"
+lore = "She remembers heaven. She doesn't miss it. What she misses is the version of herself that belonged there."
+color = Color(0.6758884, 0.63129175, 0.29107317, 1)
+cooldown = 10.5
+icon = ExtResource("4_y8kkd")
+portrait = ExtResource("5_hown8")
+collision_rects = Array[ExtResource("1_y8kkd")]([ExtResource("2_y8kkd"), ExtResource("3_hown8")])
+rarity = 2
+pull_animation = ExtResource("6_hown8")
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

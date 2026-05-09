@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://b522o3juj514h"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_3e46t"]
+[ext_resource type="Resource" uid="uid://bqyiv00687ddd" path="res://resources/shapes/shape_circle_275_offsetA.tres" id="2_3dc8p"]
+[ext_resource type="Resource" uid="uid://nhdwmnyh6u8q" path="res://resources/shapes/shape_circle_275_offsetB.tres" id="3_02n62"]
+[ext_resource type="Resource" uid="uid://cpgv56dx05svu" path="res://resources/shapes/shape_circle_275_offsetC.tres" id="4_3y0wh"]
+[ext_resource type="Texture2D" uid="uid://bfrj5xnb8snfv" path="res://assets/portraits/wren copy.png" id="5_3dc8p"]
+[ext_resource type="Texture2D" uid="uid://dvyas7r4fxgbe" path="res://assets/portraits/wren.jpg" id="6_02n62"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="6_ydc0o"]
+[ext_resource type="VideoStream" uid="uid://dm5saq7liat74" path="res://assets/pull_animations/wren_pull.ogv" id="7_02n62"]
+
+[resource]
+script = ExtResource("6_ydc0o")
+hero_id = 29
+name = "Wren"
+role = "Stargazer"
+lore = "She mapped the sky before she mapped the earth. The stars told her things the earth never could. She's still deciding what to do with what she knows."
+color = Color(0.2879566, 0.33986568, 0.797256, 1)
+cooldown = 10.0
+icon = ExtResource("5_3dc8p")
+portrait = ExtResource("6_02n62")
+collision_rects = Array[ExtResource("1_3e46t")]([ExtResource("2_3dc8p"), ExtResource("3_02n62"), ExtResource("4_3y0wh")])
+rarity = 2
+pull_animation = ExtResource("7_02n62")
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

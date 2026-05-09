@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://27fv2ykejrse"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_xme0k"]
+[ext_resource type="Resource" uid="uid://cayybf3s45fxh" path="res://resources/shapes/shape_rect_hor_600.tres" id="2_xme0k"]
+[ext_resource type="Resource" uid="uid://lyluk08dp58l" path="res://resources/shapes/shape_rect_ver_600.tres" id="3_8nxwh"]
+[ext_resource type="Texture2D" uid="uid://mb2n7fc0y7yb" path="res://assets/portraits/valdris copy.png" id="4_xme0k"]
+[ext_resource type="Texture2D" uid="uid://cuo1j4klf7s00" path="res://assets/portraits/valdris.jpg" id="5_8nxwh"]
+[ext_resource type="VideoStream" uid="uid://bruxc1fh4ib2q" path="res://assets/pull_animations/valdris_pull.ogv" id="6_8nxwh"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="6_mmqcg"]
+
+[resource]
+script = ExtResource("6_mmqcg")
+hero_id = 27
+name = "Valdris"
+role = "Warlord"
+lore = "A hundred battles. A hundred victories. Not because he's undefeated — because he counts differently than you do."
+color = Color(0.60749906, 0.08080565, 0.13027894, 1)
+cooldown = 10.5
+icon = ExtResource("4_xme0k")
+portrait = ExtResource("5_8nxwh")
+collision_rects = Array[ExtResource("1_xme0k")]([ExtResource("2_xme0k"), ExtResource("3_8nxwh")])
+polygon_points = PackedVector2Array(50, -300, 50, -50, 300, -50, 300, 50, 50, 50, 50, 300, -50, 300, -50, 50, -300, 50, -300, -50, -50, -50, -50, -300)
+rarity = 2
+pull_animation = ExtResource("6_8nxwh")
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

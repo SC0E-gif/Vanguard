@@ -1,18 +1,20 @@
 [gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://cbsmsu7uj22qd"]
 
 [ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_abvos"]
-[ext_resource type="Texture2D" uid="uid://dfrtdy48dbylw" path="res://assets/common_3 icon.png" id="2_1eloe"]
-[ext_resource type="Resource" uid="uid://batm5eh63hq2b" path="res://resources/shapes/shape_basic_square.tres" id="2_lknlg"]
+[ext_resource type="Resource" uid="uid://bkr56rrcvsmfc" path="res://resources/shapes/shape_rect_hor_400_thin.tres" id="2_lknlg"]
 [ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="2_ud625"]
-[ext_resource type="Texture2D" uid="uid://dtqlsyi0f8ad5" path="res://assets/common_3.jpg" id="3_lknlg"]
+[ext_resource type="Texture2D" uid="uid://c287rpg3m0pq6" path="res://assets/portraits/tess copy.png" id="3_lknlg"]
+[ext_resource type="Texture2D" uid="uid://cl2abgynqxxrn" path="res://assets/portraits/tess.jpg" id="4_8ayu7"]
 
 [resource]
 script = ExtResource("2_ud625")
-hero_id = 7
-name = "Anna"
-color = Color(0.5529412, 0.2627451, 0.105882354, 1)
-cooldown = 10.0
-icon = ExtResource("2_1eloe")
-portrait = ExtResource("3_lknlg")
+hero_id = 8
+name = "Tess"
+role = "Scout"
+lore = "She's already seen what's coming. She just hasn't decided whether to warn you yet."
+color = Color(0.24590737, 0.3974216, 0.74486387, 1)
+cooldown = 9.0
+icon = ExtResource("3_lknlg")
+portrait = ExtResource("4_8ayu7")
 collision_rects = Array[ExtResource("1_abvos")]([ExtResource("2_lknlg")])
 metadata/_custom_type_script = "uid://blgjmbiw15bv7"

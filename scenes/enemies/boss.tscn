@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://cmmpl58ef7q3r"]
+
+[ext_resource type="Script" uid="uid://bprnpqb5vmnf7" path="res://scenes/enemies/boss.gd" id="1_3uc6t"]
+[ext_resource type="Script" uid="uid://b8kkvic10i1ps" path="res://scenes/enemies/boss_spawner.gd" id="2_ub7yk"]
+[ext_resource type="PackedScene" uid="uid://dxfjdw40fo6dh" path="res://scenes/enemies/health_bar.tscn" id="3_ub7yk"]
+[ext_resource type="Shader" uid="uid://cq2qa8pnylbno" path="res://scenes/enemies/chromaKey.gdshader" id="4_yye4w"]
+[ext_resource type="SpriteFrames" uid="uid://bl3vloyn34d1b" path="res://resources/sprites/boss_1.tres" id="5_rvo7g"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_utcrb"]
+size = Vector2(60, 60)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_uq4kr"]
+shader = ExtResource("4_yye4w")
+shader_parameter/tolerance = 0.5
+
+[node name="Boss" type="CharacterBody2D" unique_id=2072021777]
+script = ExtResource("1_3uc6t")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1499870350]
+shape = SubResource("RectangleShape2D_utcrb")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=174004347]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -30.0
+offset_top = -30.0
+offset_right = 30.0
+offset_bottom = 30.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BossSpawner" type="Node2D" parent="." unique_id=207417650]
+script = ExtResource("2_ub7yk")
+
+[node name="HealthBar" parent="." unique_id=134596790 instance=ExtResource("3_ub7yk")]
+position = Vector2(-30, -45)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1064059900]
+material = SubResource("ShaderMaterial_uq4kr")
+scale = Vector2(0.24, 0.24)
+sprite_frames = ExtResource("5_rvo7g")

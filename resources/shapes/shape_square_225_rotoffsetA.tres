@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ShapeRect" format=3 uid="uid://be8foymto6quu"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_0nibg"]
+
+[resource]
+script = ExtResource("1_0nibg")
+offset = Vector2(0, -200)
+size = Vector2(225, 225)
+rotation_degrees = 45.0
+metadata/_custom_type_script = "uid://befm5e46bd2ln"

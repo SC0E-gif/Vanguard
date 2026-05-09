@@ -1,18 +1,20 @@
 [gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://dlffd3vlong0t"]
 
 [ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_rjvlx"]
-[ext_resource type="Resource" uid="uid://batm5eh63hq2b" path="res://resources/shapes/shape_basic_square.tres" id="2_dg7sd"]
+[ext_resource type="Resource" uid="uid://cnt5sm3wi2sxe" path="res://resources/shapes/shape_rect_ver_400_thin.tres" id="2_dg7sd"]
 [ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="2_nrl0p"]
-[ext_resource type="Texture2D" uid="uid://b2qxsv3niww1e" path="res://assets/common_1 icon.png" id="2_s7ks1"]
-[ext_resource type="Texture2D" uid="uid://31nkv5ne86p4" path="res://assets/common_1.jpg" id="3_dg7sd"]
+[ext_resource type="Texture2D" uid="uid://cr6c11p268fpk" path="res://assets/portraits/garren copy.png" id="3_dg7sd"]
+[ext_resource type="Texture2D" uid="uid://bngo1adlfljn" path="res://assets/portraits/garren.jpg" id="4_bo213"]
 
 [resource]
 script = ExtResource("2_nrl0p")
-hero_id = 5
-name = "Henry"
+hero_id = 6
+name = "Garren"
+role = "Soldier"
+lore = "Fifteen years on the front line and still standing. Garren doesn't fight for glory — he fights because someone has to."
 color = Color(0.5529412, 0.2627451, 0.105882354, 1)
-cooldown = 10.0
-icon = ExtResource("2_s7ks1")
-portrait = ExtResource("3_dg7sd")
+cooldown = 9.0
+icon = ExtResource("3_dg7sd")
+portrait = ExtResource("4_bo213")
 collision_rects = Array[ExtResource("1_rjvlx")]([ExtResource("2_dg7sd")])
 metadata/_custom_type_script = "uid://blgjmbiw15bv7"

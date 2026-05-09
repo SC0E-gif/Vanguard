@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://cxmcu4gbqvjox"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_nmjxt"]
+[ext_resource type="Resource" uid="uid://c387swfoioig1" path="res://resources/shapes/shape_rect_hor_500.tres" id="2_y51m1"]
+[ext_resource type="Resource" uid="uid://bahad3x2tva8j" path="res://resources/shapes/shape_circle_225_offset.tres" id="3_nmjxt"]
+[ext_resource type="Texture2D" uid="uid://ciq1m41evig5r" path="res://assets/portraits/dorian copy.png" id="4_y51m1"]
+[ext_resource type="Texture2D" uid="uid://bs8gn132g7uc0" path="res://assets/portraits/dorian.jpg" id="5_nmjxt"]
+[ext_resource type="VideoStream" uid="uid://b8siovugkkeht" path="res://assets/pull_animations/dorian_pull.ogv" id="6_nmjxt"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="7_negvm"]
+
+[resource]
+script = ExtResource("7_negvm")
+hero_id = 30
+name = "Dorian"
+role = "Archmage"
+lore = "Has forgotten more magic than most wizards learn. Occasionally remembers something new. The consequences are rarely small."
+color = Color(0.14759001, 0.48686785, 0.94723064, 1)
+cooldown = 10.5
+icon = ExtResource("4_y51m1")
+portrait = ExtResource("5_nmjxt")
+collision_rects = Array[ExtResource("1_nmjxt")]([ExtResource("2_y51m1"), ExtResource("3_nmjxt")])
+rarity = 2
+pull_animation = ExtResource("6_nmjxt")
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

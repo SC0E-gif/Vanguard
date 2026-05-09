@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://bjhcngxlsel7l"]
+
+[ext_resource type="Script" uid="uid://dlxkk7r7en1sx" path="res://scripts/enemy_data.gd" id="1_rww3e"]
+[ext_resource type="Resource" uid="uid://c7uetgr04w57i" path="res://resources/enemies/enemy_fast.tres" id="2_f406u"]
+[ext_resource type="SpriteFrames" uid="uid://bqj65tqwp65" path="res://resources/sprites/orange_ooze.tres" id="3_5xknf"]
+
+[resource]
+script = ExtResource("1_rww3e")
+step_size = 25.0
+hp_visuals = Array[Color]([Color(1, 0.64685506, 0, 0.5)])
+splits_into = ExtResource("2_f406u")
+split_count = 2
+sprite_frames = ExtResource("3_5xknf")
+metadata/_custom_type_script = "uid://dlxkk7r7en1sx"

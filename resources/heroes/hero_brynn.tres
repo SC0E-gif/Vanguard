@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://dgpoowosjeisu"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_h33ar"]
+[ext_resource type="Resource" uid="uid://bsus7k0wp0t34" path="res://resources/shapes/shape_rect_ver_400_wide.tres" id="2_h33ar"]
+[ext_resource type="Texture2D" uid="uid://dts4juplmym1r" path="res://assets/portraits/brynn copy.png" id="3_h33ar"]
+[ext_resource type="Texture2D" uid="uid://rtcnf4d7jqm4" path="res://assets/portraits/brynn.jpeg" id="4_ktylc"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="5_ncy16"]
+
+[resource]
+script = ExtResource("5_ncy16")
+hero_id = 17
+name = "Brynn"
+role = "Shield Maiden"
+lore = "Every scar on her shield is a story. She doesn't tell them. She doesn't need to."
+color = Color(0.7780284, 0.39897913, 0.30625477, 1)
+cooldown = 11.0
+icon = ExtResource("3_h33ar")
+portrait = ExtResource("4_ktylc")
+collision_rects = Array[ExtResource("1_h33ar")]([ExtResource("2_h33ar")])
+rarity = 1
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

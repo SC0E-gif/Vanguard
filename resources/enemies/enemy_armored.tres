@@ -1,11 +1,14 @@
 [gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://f634xvu6rttw"]
 
 [ext_resource type="Script" uid="uid://dlxkk7r7en1sx" path="res://scripts/enemy_data.gd" id="1_s3pj0"]
+[ext_resource type="SpriteFrames" uid="uid://d02evt8bd6578" path="res://resources/sprites/armored_goblin_walking.tres" id="2_2ds22"]
 
 [resource]
 script = ExtResource("1_s3pj0")
+max_hp = 2
 hp = 2
 step_size = 20.0
 step_interval = 1.5
-color = Color(0.84434205, 0.1940737, 0.7937328, 1)
+hp_visuals = Array[Color]([Color(0.8433892, 0.1931151, 0.7923846, 0.5), Color(1, 0, 0, 0.5)])
+sprite_frames = ExtResource("2_2ds22")
 metadata/_custom_type_script = "uid://dlxkk7r7en1sx"

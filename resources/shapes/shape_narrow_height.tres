@@ -4,5 +4,5 @@
 
 [resource]
 script = ExtResource("1_cmqet")
-size = Vector2(40, 800)
+size = Vector2(800, 40)
 metadata/_custom_type_script = "uid://befm5e46bd2ln"

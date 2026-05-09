@@ -13,11 +13,10 @@ func _ready() -> void:
 	$BtnBack.pressed.connect(_on_btn_back_pressed)
 	$BtnPlay.pressed.connect(_on_btn_play_pressed)
 	
-	for hero_id in collection:
-		if collection[hero_id]["unlocked"]:
-			var hero_data = hero_registry.get_hero_data(hero_id)
-			if hero_data:
-				unlocked_heroes.append(hero_data)
+	var sorted_heroes = PlayerManager.get_sorted_heroes()
+	
+	unlocked_heroes = sorted_heroes.filter(func(hero): 
+		return collection[hero.hero_id]["unlocked"])
 	
 	for hero_data in unlocked_heroes:
 		var card = hero_card.instantiate()
@@ -46,4 +45,4 @@ func _on_btn_play_pressed():
 	get_tree().change_scene_to_file("res://scenes/UI/battle.tscn")
 
 func _on_btn_back_pressed():
-	get_tree().change_scene_to_file("res://scenes/UI/main_menu.tscn")
+	get_tree().change_scene_to_file("res://scenes/UI/level_select.tscn")

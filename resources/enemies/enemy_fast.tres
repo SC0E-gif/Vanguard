@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://c7uetgr04w57i"]
+
+[ext_resource type="Script" uid="uid://dlxkk7r7en1sx" path="res://scripts/enemy_data.gd" id="1_hjs0k"]
+[ext_resource type="SpriteFrames" uid="uid://bcfmo24erjmhj" path="res://resources/sprites/green_ooze.tres" id="2_vv3ax"]
+
+[resource]
+script = ExtResource("1_hjs0k")
+step_size = 50.0
+step_interval = 0.75
+lateral_wobble = 12.0
+hp_visuals = Array[Color]([Color(0, 1, 0, 0.5)])
+sprite_frames = ExtResource("2_vv3ax")
+metadata/_custom_type_script = "uid://dlxkk7r7en1sx"

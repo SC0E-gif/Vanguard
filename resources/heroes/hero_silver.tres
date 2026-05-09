@@ -1,17 +1,25 @@
-[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://dmvt3iv2ujv4m"]
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://cfxh0ur64uc05"]
 
 [ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_k1g1b"]
 [ext_resource type="Texture2D" uid="uid://chegnkrruvv4w" path="res://assets/silver icon.png" id="2_2skyc"]
 [ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="2_7mgln"]
+[ext_resource type="Resource" uid="uid://c1m3o2obx44c6" path="res://resources/shapes/shape_rect_600_rot45.tres" id="2_yj0oa"]
+[ext_resource type="Resource" uid="uid://b3w1jbye5dp3m" path="res://resources/shapes/shape_rect_600_rot-45.tres" id="3_hbfvl"]
 [ext_resource type="Texture2D" uid="uid://ekkm2pae3sj1" path="res://assets/silver portrait.jpg" id="3_s3xua"]
+[ext_resource type="VideoStream" uid="uid://dnwos7qy4n0pq" path="res://assets/pull_animations/silver_pull.ogv" id="6_hbfvl"]
 
 [resource]
 script = ExtResource("2_7mgln")
-hero_id = 12
+hero_id = 5
 name = "Silver"
+role = "Pirate Lord"
+lore = "They say he's stolen from gods, cheated death twice, and owes favors to things that don't have names. Silver just smiles and asks what you're drinking."
 color = Color(0.48447555, 0.507645, 0.5429005, 1)
-cooldown = 9.0
+cooldown = 10.5
 icon = ExtResource("2_2skyc")
 portrait = ExtResource("3_s3xua")
+collision_rects = Array[ExtResource("1_k1g1b")]([ExtResource("2_yj0oa"), ExtResource("3_hbfvl")])
+polygon_points = PackedVector2Array(0, -70.7, 176.8, -247.5, 247.5, -176.8, 70.7, 0, 247.5, 176.8, 176.8, 247.5, 0, 70.7, -176.8, 247.5, -247.5, 176.8, -70.7, 0, -247.5, -176.8, -176.8, -247.5)
 rarity = 2
+pull_animation = ExtResource("6_hbfvl")
 metadata/_custom_type_script = "uid://blgjmbiw15bv7"

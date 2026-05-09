@@ -1,7 +1,6 @@
 class_name EnemySpawner
 extends Node2D
 
-#@export var wave_data: WaveData
 @export var enemy_scene: PackedScene
 
 var current_wave_index: int = 0
@@ -27,7 +26,8 @@ func _load_wave(index: int):
 	wave_timer = 0.0
 	spawn_timer = 0.0
 	enemies_spawned = 0
-	print("Wave ", index + 1, " started, duration: ", current_wave.duration, " count: ", current_wave.enemy_count)
+	if current_wave.boss_data:
+		spawn_boss()
 
 func _process(delta):
 	if not active or current_wave == null:
@@ -66,3 +66,12 @@ func _on_all_waves_complete():
 	active = false
 	SignalBus.all_waves_complete.emit()
 	print("All waves complete!")
+	
+func spawn_boss():
+	var boss = current_wave.boss_scene.instantiate()
+	boss.data = current_wave.boss_data
+	var lane_width = LevelManager.current_level.battlefield_width / current_wave.lane_count
+	var lane_index = randi() % current_wave.lane_count
+	var x_pos = lane_index * lane_width + lane_width / 2.0
+	boss.position = Vector2 (x_pos, 30.0 * boss.data.size_mult)
+	get_parent().add_child(boss)

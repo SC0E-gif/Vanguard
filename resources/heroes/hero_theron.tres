@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://jwftcylkjhei"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_0ybsv"]
+[ext_resource type="Resource" uid="uid://bkk6vll3hcgeo" path="res://resources/shapes/shape_rect_400_wide_rot45.tres" id="2_4j7g6"]
+[ext_resource type="Texture2D" uid="uid://b3hn0q64amfr5" path="res://assets/portraits/theron copy.png" id="3_4j7g6"]
+[ext_resource type="Texture2D" uid="uid://cpgofyja7x6pe" path="res://assets/portraits/theron.jpg" id="4_i814d"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="5_0351m"]
+
+[resource]
+script = ExtResource("5_0351m")
+hero_id = 21
+name = "Theron"
+role = "Cavalry Officer"
+lore = "The charge is the message. Theron just delivers it faster than most."
+color = Color(0.8001331, 0.121898375, 0.193371, 1)
+cooldown = 11.5
+icon = ExtResource("3_4j7g6")
+portrait = ExtResource("4_i814d")
+collision_rects = Array[ExtResource("1_0ybsv")]([ExtResource("2_4j7g6")])
+rarity = 1
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

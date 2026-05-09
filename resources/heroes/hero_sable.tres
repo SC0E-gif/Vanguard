@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://c7t3ogltouot2"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_8kjit"]
+[ext_resource type="Resource" uid="uid://chp2dxsldnoiy" path="res://resources/shapes/shape_tri_400_down.tres" id="2_2vq55"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="2_y6i7u"]
+[ext_resource type="Texture2D" uid="uid://cvafvain7v2xx" path="res://assets/portraits/sable copy.png" id="3_2vq55"]
+[ext_resource type="Texture2D" uid="uid://c0m0hx8pfy7wo" path="res://assets/portraits/sable.jpg" id="4_mc57d"]
+
+[resource]
+script = ExtResource("2_y6i7u")
+hero_id = 20
+name = "Sable"
+role = "Panther Assassin"
+lore = "You won't hear her coming. You won't hear anything after, either."
+color = Color(0.36163235, 0.09901645, 0.6483673, 1)
+cooldown = 10.5
+icon = ExtResource("3_2vq55")
+portrait = ExtResource("4_mc57d")
+collision_rects = Array[ExtResource("1_8kjit")]([ExtResource("2_2vq55")])
+rarity = 1
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

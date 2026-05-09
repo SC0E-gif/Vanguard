@@ -1,0 +1,30 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dvtqwfy5f7j18"]
+
+[ext_resource type="Texture2D" uid="uid://dx3wbnpbs30u" path="res://resources/sprites/goblin/sprite_1.jpeg" id="1_mmi1x"]
+[ext_resource type="Texture2D" uid="uid://c6styv6wgcr2n" path="res://resources/sprites/goblin/sprite_2.jpeg" id="2_c2e6g"]
+[ext_resource type="Texture2D" uid="uid://dxvxrfahsgtaj" path="res://resources/sprites/goblin/sprite3.jpeg" id="3_81mp5"]
+[ext_resource type="Texture2D" uid="uid://bx1hbq3j4ijiu" path="res://resources/sprites/goblin/sprite4.jpeg" id="4_arfwo"]
+[ext_resource type="Texture2D" uid="uid://cd00rdqby3cmj" path="res://resources/sprites/goblin/sprite5.jpeg" id="5_g4wym"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_mmi1x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_c2e6g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_81mp5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_arfwo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_g4wym")
+}],
+"loop": true,
+"name": &"default",
+"speed": 4.0
+}]

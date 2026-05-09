@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://ch7oc1gknf4li"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_scp05"]
+[ext_resource type="Resource" uid="uid://pt43ou86hds7" path="res://resources/shapes/shape_square_250_rot45.tres" id="2_scp05"]
+[ext_resource type="Texture2D" uid="uid://b5ngaj04duu16" path="res://assets/portraits/rook copy.png" id="3_scp05"]
+[ext_resource type="Texture2D" uid="uid://bcu6fxl75nf2x" path="res://assets/portraits/rook.jpg" id="4_wwnjm"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="5_ph4aq"]
+
+[resource]
+script = ExtResource("5_ph4aq")
+hero_id = 24
+name = "Rook"
+role = "Fighter"
+lore = "Fought his way out of the pits. Kept fighting after. Old habit."
+color = Color(0.5962347, 0.57825285, 0.35775465, 1)
+cooldown = 10.0
+icon = ExtResource("3_scp05")
+portrait = ExtResource("4_wwnjm")
+collision_rects = Array[ExtResource("1_scp05")]([ExtResource("2_scp05")])
+rarity = 1
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

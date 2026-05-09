@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://701nqwrh33eb"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_giccj"]
+[ext_resource type="Resource" uid="uid://cayybf3s45fxh" path="res://resources/shapes/shape_rect_hor_600.tres" id="2_rn32x"]
+[ext_resource type="Texture2D" uid="uid://bh06sfifnd0p" path="res://assets/Kael icon.png" id="3_giccj"]
+[ext_resource type="Texture2D" uid="uid://5ykrkr0et75p" path="res://assets/Kael portrait.jpg" id="4_rn32x"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="5_6akyi"]
+
+[resource]
+script = ExtResource("5_6akyi")
+hero_id = 15
+name = "Kael"
+role = "Knight"
+lore = "They said the blade was too heavy to wield. Kael said they weren't strong enough to stop him."
+color = Color(0.22526503, 0.40813512, 0.5649634, 1)
+cooldown = 10.0
+icon = ExtResource("3_giccj")
+portrait = ExtResource("4_rn32x")
+collision_rects = Array[ExtResource("1_giccj")]([ExtResource("2_rn32x")])
+rarity = 1
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

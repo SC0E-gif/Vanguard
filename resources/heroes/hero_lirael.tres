@@ -3,15 +3,19 @@
 [ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_0x22i"]
 [ext_resource type="Texture2D" uid="uid://dthnqm1samn0l" path="res://assets/lirael icon.png" id="2_0ux2t"]
 [ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="2_rgy4r"]
+[ext_resource type="Resource" uid="uid://iqur1b38mvtb" path="res://resources/shapes/shape_circle_300.tres" id="2_wechx"]
 [ext_resource type="Texture2D" uid="uid://bf674wdcxd78p" path="res://assets/lirael portrait.jpg" id="3_wechx"]
 
 [resource]
 script = ExtResource("2_rgy4r")
-hero_id = 3
+hero_id = 1
 name = "Lirael"
+role = "Fire Mage"
+lore = "She didn't choose fire. Fire chose her. She's made peace with that."
 color = Color(0.87350005, 0.042700224, 0.115800284, 1)
-cooldown = 10.0
+cooldown = 10.5
 icon = ExtResource("2_0ux2t")
 portrait = ExtResource("3_wechx")
-rarity = 2
+collision_rects = Array[ExtResource("1_0x22i")]([ExtResource("2_wechx")])
+rarity = 1
 metadata/_custom_type_script = "uid://blgjmbiw15bv7"

@@ -2,17 +2,19 @@
 
 [ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_i77n6"]
 [ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="2_fg4d7"]
-[ext_resource type="Texture2D" uid="uid://miv7dbanb0u6" path="res://assets/common_5 icon.png" id="2_g2fc8"]
-[ext_resource type="Resource" uid="uid://batm5eh63hq2b" path="res://resources/shapes/shape_basic_square.tres" id="2_im25c"]
-[ext_resource type="Texture2D" uid="uid://c4jqniodb8hej" path="res://assets/common_5.jpg" id="3_im25c"]
+[ext_resource type="Resource" uid="uid://v53nt6mkaf12" path="res://resources/shapes/shape_rect_hor_250_wide.tres" id="2_im25c"]
+[ext_resource type="Texture2D" uid="uid://bumkoll2nl1m" path="res://assets/portraits/brak copy.png" id="3_im25c"]
+[ext_resource type="Texture2D" uid="uid://5mib6xps8iu8" path="res://assets/portraits/brak.jpg" id="4_p23md"]
 
 [resource]
 script = ExtResource("2_fg4d7")
-hero_id = 9
-name = "Rowan"
-color = Color(0.5548931, 0.26180834, 0.10663117, 1)
-cooldown = 10.0
-icon = ExtResource("2_g2fc8")
-portrait = ExtResource("3_im25c")
+hero_id = 10
+name = "Brak"
+role = "Berserker"
+lore = "Talks less than he hits. Hits more than most armies."
+color = Color(0.41999668, 0.06299878, 0.20422104, 1)
+cooldown = 13.5
+icon = ExtResource("3_im25c")
+portrait = ExtResource("4_p23md")
 collision_rects = Array[ExtResource("1_i77n6")]([ExtResource("2_im25c")])
 metadata/_custom_type_script = "uid://blgjmbiw15bv7"

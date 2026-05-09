@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="LevelData" format=3 uid="uid://dartcvfggjq7k"]
+
+[ext_resource type="Texture2D" uid="uid://dei5m8bief6pg" path="res://assets/lvl_10 copy.jpg" id="1_hhem6"]
+[ext_resource type="Script" uid="uid://7758du6uidu8" path="res://scripts/level_data.gd" id="1_vtht6"]
+[ext_resource type="Script" uid="uid://d2jdu0m06emda" path="res://scripts/wave_data.gd" id="2_l32eq"]
+[ext_resource type="Resource" uid="uid://d2u42piem780o" path="res://resources/levels/wave_10_1.tres" id="3_ctji5"]
+[ext_resource type="Resource" uid="uid://dlkoc03muvonv" path="res://resources/levels/wave_10_2.tres" id="4_l32eq"]
+[ext_resource type="Resource" uid="uid://dsvoqu887p0qx" path="res://resources/levels/wave_10_3.tres" id="5_hhem6"]
+[ext_resource type="Resource" uid="uid://dnvoypyauy2yd" path="res://resources/levels/wave_10_4.tres" id="6_3pldd"]
+
+[resource]
+script = ExtResource("1_vtht6")
+name = "Level Ten"
+level_id = 9
+color = Color(0.64698607, 0.14237681, 0.93155295, 1)
+danger_line = 980.0
+waves = Array[ExtResource("2_l32eq")]([ExtResource("3_ctji5"), ExtResource("4_l32eq"), ExtResource("5_hhem6"), ExtResource("6_3pldd")])
+two_star_threshold = 800
+three_star_threshold = 1000
+background = ExtResource("1_hhem6")
+metadata/_custom_type_script = "uid://7758du6uidu8"

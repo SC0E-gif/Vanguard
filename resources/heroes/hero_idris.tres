@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://761wxjbjrmbs"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_bkv6o"]
+[ext_resource type="Resource" uid="uid://be8foymto6quu" path="res://resources/shapes/shape_square_225_rotoffsetA.tres" id="2_5d8hx"]
+[ext_resource type="Resource" uid="uid://dl51mo10usq7t" path="res://resources/shapes/shape_square_225_rotoffsetB.tres" id="3_jttuv"]
+[ext_resource type="Resource" uid="uid://c1arf1ly23sg7" path="res://resources/shapes/shape_square_225_rotoffsetC.tres" id="4_fhe8c"]
+[ext_resource type="Texture2D" uid="uid://bbvqgbc44378e" path="res://assets/portraits/idris copy.png" id="5_5d8hx"]
+[ext_resource type="Texture2D" uid="uid://cyclq6u5a5llg" path="res://assets/portraits/idris.jpeg" id="6_jttuv"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="6_lvavm"]
+[ext_resource type="VideoStream" uid="uid://by4vk7x8yqtx1" path="res://assets/pull_animations/idris_pull.ogv" id="7_jttuv"]
+
+[resource]
+script = ExtResource("6_lvavm")
+hero_id = 31
+name = "Idris"
+role = "Void Knight"
+lore = "Walked into the void to find something. Came back changed. Won't say whether he found it."
+color = Color(0.7201721, 0.2370787, 0.97544414, 1)
+cooldown = 11.0
+icon = ExtResource("5_5d8hx")
+portrait = ExtResource("6_jttuv")
+collision_rects = Array[ExtResource("1_bkv6o")]([ExtResource("2_5d8hx"), ExtResource("3_jttuv"), ExtResource("4_fhe8c")])
+rarity = 2
+pull_animation = ExtResource("7_jttuv")
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

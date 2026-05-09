@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://iasbo5b05lpi"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_bm7pc"]
+[ext_resource type="Resource" uid="uid://c6vjql88ngyiv" path="res://resources/shapes/shape_square_275_rotoffsetA.tres" id="2_bm7pc"]
+[ext_resource type="Resource" uid="uid://dvy37sw7t0uc3" path="res://resources/shapes/shape_square_275_rotoffsetB.tres" id="3_ucurg"]
+[ext_resource type="Texture2D" uid="uid://q6g6iadpo6xm" path="res://assets/portraits/devon copy.png" id="4_bm7pc"]
+[ext_resource type="Texture2D" uid="uid://c7rdcil5wwefr" path="res://assets/portraits/devon.jpg" id="5_ucurg"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="6_oeu7f"]
+[ext_resource type="VideoStream" uid="uid://x7nvc63xbqvo" path="res://assets/pull_animations/devon_pull.ogv" id="6_ucurg"]
+
+[resource]
+script = ExtResource("6_oeu7f")
+hero_id = 28
+name = "Devon"
+role = "Twin Blade Dancer"
+lore = "The blades are extensions of thought. The dance is a conversation. Nobody who's seen it has been able to describe it afterward."
+color = Color(0.7234512, 0.3649119, 0.5622275, 1)
+cooldown = 11.5
+icon = ExtResource("4_bm7pc")
+portrait = ExtResource("5_ucurg")
+collision_rects = Array[ExtResource("1_bm7pc")]([ExtResource("2_bm7pc"), ExtResource("3_ucurg")])
+rarity = 2
+pull_animation = ExtResource("6_ucurg")
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

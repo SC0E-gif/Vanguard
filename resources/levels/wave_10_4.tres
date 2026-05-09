@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="WaveData" format=3 uid="uid://dnvoypyauy2yd"]
+
+[ext_resource type="Script" uid="uid://dlxkk7r7en1sx" path="res://scripts/enemy_data.gd" id="1_a6i35"]
+[ext_resource type="Resource" uid="uid://f634xvu6rttw" path="res://resources/enemies/enemy_armored.tres" id="2_8nv4f"]
+[ext_resource type="Script" uid="uid://d2jdu0m06emda" path="res://scripts/wave_data.gd" id="4_0nyh0"]
+
+[resource]
+script = ExtResource("4_0nyh0")
+enemy_types = Array[ExtResource("1_a6i35")]([ExtResource("2_8nv4f")])
+enemy_count = 45
+spawn_interval = 1.25
+lane_count = 6
+duration = 45.0
+metadata/_custom_type_script = "uid://d2jdu0m06emda"

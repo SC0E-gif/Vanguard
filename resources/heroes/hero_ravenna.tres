@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://chxyi66eejtva"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_tbrd2"]
+[ext_resource type="Resource" uid="uid://brpicopwbxtnn" path="res://resources/shapes/shape_circle_150_offsetA.tres" id="4_h514y"]
+[ext_resource type="Resource" uid="uid://b0qtf01t37ffa" path="res://resources/shapes/shape_circle_150_offsetB.tres" id="5_ce2vc"]
+[ext_resource type="Resource" uid="uid://dw7c7dblat5oh" path="res://resources/shapes/shape_circle_150_offsetC.tres" id="6_0yoe4"]
+[ext_resource type="Resource" uid="uid://b5llenta2dmgo" path="res://resources/shapes/shape_circle_150_offsetD.tres" id="6_6iaop"]
+[ext_resource type="Resource" uid="uid://iqur1b38mvtb" path="res://resources/shapes/shape_circle_300.tres" id="6_uec8l"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="7_ce2vc"]
+[ext_resource type="Texture2D" uid="uid://d3lenr4lo3hu3" path="res://assets/portraits/ravenna copy.png" id="8_6iaop"]
+[ext_resource type="VideoStream" uid="uid://ddwishf1so12p" path="res://assets/pull_animations/ravenna_pull.ogv" id="9_6iaop"]
+[ext_resource type="Texture2D" uid="uid://dih3huy7wroop" path="res://assets/portraits/ravenna.jpeg" id="9_g1hvd"]
+
+[resource]
+script = ExtResource("7_ce2vc")
+hero_id = 32
+name = "Ravenna"
+role = "War Witch"
+lore = "She doesn't start wars. She arrives after they start and makes them considerably worse for one side specifically."
+color = Color(0.5995257, 0.03551106, 0.64190966, 1)
+cooldown = 11.0
+icon = ExtResource("8_6iaop")
+portrait = ExtResource("9_g1hvd")
+collision_rects = Array[ExtResource("1_tbrd2")]([ExtResource("4_h514y"), ExtResource("5_ce2vc"), ExtResource("6_0yoe4"), ExtResource("6_uec8l"), ExtResource("6_6iaop")])
+rarity = 2
+pull_animation = ExtResource("9_6iaop")
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

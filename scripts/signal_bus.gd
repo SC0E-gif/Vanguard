@@ -19,3 +19,5 @@ signal game_over()
 signal kill_registered()
 @warning_ignore("unused_signal")
 signal attack_executed(hero_name: String, kills: int)
+@warning_ignore("unused_signal")
+signal level_complete

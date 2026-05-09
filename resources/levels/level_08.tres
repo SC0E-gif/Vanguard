@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="LevelData" format=3 uid="uid://3g2gkkrliprs"]
+
+[ext_resource type="Texture2D" uid="uid://uuaf72dxopxy" path="res://assets/lvl_8.jpg" id="1_2tguw"]
+[ext_resource type="Script" uid="uid://7758du6uidu8" path="res://scripts/level_data.gd" id="1_3uydq"]
+[ext_resource type="Script" uid="uid://d2jdu0m06emda" path="res://scripts/wave_data.gd" id="2_gpobu"]
+[ext_resource type="Resource" uid="uid://cetlu4o44qfo" path="res://resources/levels/wave_8_1.tres" id="3_4t1g1"]
+[ext_resource type="Resource" uid="uid://b4avus881j5gg" path="res://resources/levels/wave_8_2.tres" id="4_2tguw"]
+[ext_resource type="Resource" uid="uid://bi8t5oypwb6t5" path="res://resources/levels/wave_8_3.tres" id="5_387lb"]
+[ext_resource type="Resource" uid="uid://fl470y6yw36v" path="res://resources/levels/wave_8_4.tres" id="6_vvxl4"]
+[ext_resource type="Resource" uid="uid://cprk0h73hx31f" path="res://resources/levels/wave_8_5.tres" id="7_2shtb"]
+
+[resource]
+script = ExtResource("1_3uydq")
+name = "Level Eight"
+level_id = 7
+danger_line = 980.0
+waves = Array[ExtResource("2_gpobu")]([ExtResource("3_4t1g1"), ExtResource("4_2tguw"), ExtResource("5_387lb"), ExtResource("6_vvxl4"), ExtResource("7_2shtb")])
+background = ExtResource("1_2tguw")
+metadata/_custom_type_script = "uid://7758du6uidu8"

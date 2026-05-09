@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://dkhjotjmd1tdm"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_tcwg0"]
+[ext_resource type="Resource" uid="uid://c718tbg5dk7ua" path="res://resources/shapes/shape_rhombusA.tres" id="2_de2bm"]
+[ext_resource type="Resource" uid="uid://8wncmxth5yui" path="res://resources/shapes/shape_rhombusB.tres" id="3_cdvtx"]
+[ext_resource type="Resource" uid="uid://1p3tuxp6p7up" path="res://resources/shapes/shape_rhombusC.tres" id="4_hrrx3"]
+[ext_resource type="Resource" uid="uid://cck20rllkkbnw" path="res://resources/shapes/shape_rhombusD.tres" id="5_rwxe5"]
+[ext_resource type="Texture2D" uid="uid://dii24l3eth1er" path="res://assets/portraits/riss copy.png" id="6_de2bm"]
+[ext_resource type="Texture2D" uid="uid://daupmb66vnwil" path="res://assets/portraits/riss.jpg" id="7_cdvtx"]
+[ext_resource type="VideoStream" uid="uid://bcl6g7ymqvpf5" path="res://assets/pull_animations/riss_pull.ogv" id="8_cdvtx"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="9_rpwa6"]
+
+[resource]
+script = ExtResource("9_rpwa6")
+hero_id = 34
+name = "Riss"
+role = "Shadowmancer"
+lore = "Her shadow moves before she does. She says it knows her better than she knows herself. She doesn't seem bothered by this."
+color = Color(0.39673114, 0.41944468, 0.46030718, 1)
+cooldown = 10.5
+icon = ExtResource("6_de2bm")
+portrait = ExtResource("7_cdvtx")
+collision_rects = Array[ExtResource("1_tcwg0")]([ExtResource("2_de2bm"), ExtResource("3_cdvtx"), ExtResource("4_hrrx3"), ExtResource("5_rwxe5")])
+rarity = 2
+pull_animation = ExtResource("8_cdvtx")
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

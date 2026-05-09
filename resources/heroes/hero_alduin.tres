@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://dwairjg6yk83m"]
+
+[ext_resource type="Script" uid="uid://befm5e46bd2ln" path="res://scripts/shape_rect.gd" id="1_d0dg4"]
+[ext_resource type="Resource" uid="uid://bssqqpkk3incw" path="res://resources/shapes/shape_square_300.tres" id="2_d0dg4"]
+[ext_resource type="Texture2D" uid="uid://vk1n3k62wuyu" path="res://assets/portraits/alduin copy.png" id="3_d0dg4"]
+[ext_resource type="Texture2D" uid="uid://c2388meayvipx" path="res://assets/portraits/alduin.jpg" id="4_q5cn8"]
+[ext_resource type="Script" uid="uid://blgjmbiw15bv7" path="res://scripts/hero_data.gd" id="5_758ss"]
+
+[resource]
+script = ExtResource("5_758ss")
+hero_id = 25
+name = "Alduin"
+role = "Golem"
+lore = "Ancient. Patient. Occasionally mistaken for a wall. The mistake is not repeated."
+color = Color(0.5153265, 0.57722265, 0.379912, 1)
+cooldown = 12.0
+icon = ExtResource("3_d0dg4")
+portrait = ExtResource("4_q5cn8")
+collision_rects = Array[ExtResource("1_d0dg4")]([ExtResource("2_d0dg4")])
+rarity = 1
+metadata/_custom_type_script = "uid://blgjmbiw15bv7"

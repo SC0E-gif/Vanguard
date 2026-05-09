@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="WaveData" format=3 uid="uid://d2u42piem780o"]
+
+[ext_resource type="Script" uid="uid://dlxkk7r7en1sx" path="res://scripts/enemy_data.gd" id="1_62a1v"]
+[ext_resource type="Resource" uid="uid://cyk7x6iir1lbv" path="res://resources/enemies/boss_1.tres" id="1_a2e8c"]
+[ext_resource type="PackedScene" uid="uid://cmmpl58ef7q3r" path="res://scenes/enemies/boss.tscn" id="2_fp1b5"]
+[ext_resource type="Script" uid="uid://d2jdu0m06emda" path="res://scripts/wave_data.gd" id="6_0v3pc"]
+
+[resource]
+script = ExtResource("6_0v3pc")
+enemy_count = 1
+spawn_interval = 0.9
+lane_count = 1
+duration = 5.0
+boss_scene = ExtResource("2_fp1b5")
+boss_data = ExtResource("1_a2e8c")
+metadata/_custom_type_script = "uid://d2jdu0m06emda"

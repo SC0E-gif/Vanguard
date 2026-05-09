@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="WaveData" format=3 uid="uid://bxbcpjiv10lv1"]
+
+[ext_resource type="Script" uid="uid://dlxkk7r7en1sx" path="res://scripts/enemy_data.gd" id="1_v4ham"]
+[ext_resource type="Resource" uid="uid://cd40e6qwtcofg" path="res://resources/enemies/enemy_basic.tres" id="2_rbnb6"]
+[ext_resource type="Resource" uid="uid://f634xvu6rttw" path="res://resources/enemies/enemy_armored.tres" id="3_qw7gj"]
+[ext_resource type="Resource" uid="uid://c7uetgr04w57i" path="res://resources/enemies/enemy_fast.tres" id="4_08op0"]
+[ext_resource type="Resource" uid="uid://bjhcngxlsel7l" path="res://resources/enemies/enemy_splitter.tres" id="5_e8uf3"]
+[ext_resource type="Script" uid="uid://d2jdu0m06emda" path="res://scripts/wave_data.gd" id="6_5rs2d"]
+
+[resource]
+script = ExtResource("6_5rs2d")
+enemy_types = Array[ExtResource("1_v4ham")]([ExtResource("2_rbnb6"), ExtResource("2_rbnb6"), ExtResource("2_rbnb6"), ExtResource("3_qw7gj"), ExtResource("3_qw7gj"), ExtResource("3_qw7gj"), ExtResource("3_qw7gj"), ExtResource("4_08op0"), ExtResource("5_e8uf3")])
+enemy_count = 30
+spawn_interval = 1.0
+lane_count = 6
+metadata/_custom_type_script = "uid://d2jdu0m06emda"
